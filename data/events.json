@@ -27,9 +27,9 @@
   "id": "e4",
   "state": "US",
   "date": "2026-12-01",
-  "event": "Senate Democrats' leadership elections (Schumer vs. Van Hollen for leader); date may be moved earlier",
+  "event": "Senate Democrats elect their leader by secret ballot (Schumer vs. Van Hollen)",
   "type": "Congress",
-  "url": "https://news.bgov.com/bloomberg-government-news/schumer-confident-he-has-votes-to-stay-leader-with-date-in-flux"
+  "url": "https://www.kalw.org/show/your-call/2026-11-25/senate-democrats-to-pick-schumer-or-van-hollen-as-leader-on-dec-1"
  },
  {
   "id": "e5",
@@ -74,10 +74,10 @@
  {
   "id": "e10",
   "state": "OH",
-  "date": "2026-12-31",
-  "event": "SB 56 window for drinkable cannabinoid products ends",
-  "type": "Effective date",
-  "url": "https://ohiohouse.gov/members/brian-stewart/news/house-approves-conference-report-on-legislation-updating-ohios-marijuana-laws-139786"
+  "date": "2025-12-19",
+  "event": "Gov. DeWine signs SB 56 but vetoes the provision that would have let THC drinks be sold outside dispensaries for a year",
+  "type": "Executive",
+  "url": "https://www.marijuanamoment.net/ohio-governor-signs-bill-to-recriminalize-some-marijuana-activity-vetoing-provision-to-allow-thc-drinks-for-a-year"
  },
  {
   "id": "e11",
@@ -91,9 +91,9 @@
   "id": "e12",
   "state": "TX",
   "date": "2027-01-12",
-  "event": "90th Legislature convenes (hemp regulation, TCUP, legalization bills prefiled)",
+  "event": "90th Legislature convenes (legalization bills prefiled)",
   "type": "Legislature",
-  "url": "https://www.marijuanamoment.net/governors-press-congress-for-cannabis-banking-bill-newsletter-november-11-2026/"
+  "url": "https://texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins"
  },
  {
   "id": "e13",
@@ -106,18 +106,18 @@
  {
   "id": "e14",
   "state": "VA",
-  "date": "2027-01",
-  "event": "2027 General Assembly takes up transition commission's recommended changes",
+  "date": "2027-01-13",
+  "event": "2027 General Assembly convenes; the cannabis transition commission may offer recommendations",
   "type": "Legislature",
-  "url": "https://www.marijuanamoment.net/schumer-vs-van-hollen-on-cannabis-newsletter-november-17-2026/"
+  "url": "https://www.marijuanamoment.net/virginia-lawmakers-consider-using-marijuana-revenue-to-fund-substance-misuse-services-in-schools/"
  },
  {
   "id": "e15",
   "state": "VA",
   "date": "2027-02-01",
-  "event": "Retail license applications open",
+  "event": "Cannabis Control Authority timeline: by this date, conversion applications open for pharmaceutical processors and industrial hemp processors or growers, and the application process begins for some microbusiness licenses",
   "type": "Regulatory",
-  "url": "https://www.nbcwashington.com/news/local/virginia-to-allow-recreational-marijuana-to-be-sold-in-retail-stores-beginning-in-2027/4123472/"
+  "url": "https://cca.virginia.gov/business/licensing"
  },
  {
   "id": "e16",
@@ -130,18 +130,18 @@
  {
   "id": "e17",
   "state": "PA",
-  "date": "2027-01",
-  "event": "New session with Democratic trifecta; presumptive Senate President Pro Tem Costa says legalization is 'not necessarily' an immediate priority",
+  "date": "2027-01-05",
+  "event": "2027 legislative session convenes",
   "type": "Legislature",
-  "url": "https://www.marijuanamoment.net/schumer-vs-van-hollen-on-cannabis-newsletter-november-17-2026/"
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
  },
  {
   "id": "e18",
   "state": "WI",
-  "date": "2027-01",
-  "event": "New Democratic legislature and Gov. Crowley take office",
+  "date": "2027-01-04",
+  "event": "2027 legislative session begins",
   "type": "Legislature",
-  "url": "https://www.marijuanamoment.net/it-is-time-for-wisconsin-to-legalize-marijuana-but-it-needs-to-be-done-the-right-way-new-governor-says/"
+  "url": "https://www.wjfw.com/news/local/rhinelander-and-stevens-point-mayors-share-support-for-marijuana-legalization/article_3d4d2f71-30cf-438b-b5fb-7d10b73aec11.html"
  },
  {
   "id": "e19",
@@ -162,18 +162,18 @@
  {
   "id": "e21",
   "state": "NC",
-  "date": "2027-01",
-  "event": "Democratic House leadership takes over; decriminalization/medical on agenda",
+  "date": "2027-01-13",
+  "event": "General Assembly long session convenes",
   "type": "Legislature",
-  "url": "https://www.marijuanamoment.net/governors-press-congress-for-cannabis-banking-bill-newsletter-november-11-2026/"
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
  },
  {
   "id": "e22",
   "state": "TX",
-  "date": "2027-01",
-  "event": "Gov. Hinojosa, Lt. Gov. Goodwin and AG Johnson take office",
+  "date": "2027-01-19",
+  "event": "Gov. Hinojosa takes office at noon",
   "type": "Executive",
-  "url": "https://harris-sliwoski.com/?p=145220"
+  "url": "https://www.fox4news.com/news/here-is-constitutional-timeline-when-gina-hinojosa-assumes-office-texas-governor"
  },
  {
   "id": "e23",
@@ -194,10 +194,10 @@
  {
   "id": "e25",
   "state": "SC",
-  "date": "2027-01",
-  "event": "Sen. Tom Davis expected to reintroduce the Compassionate Care Act in the 2027 session",
+  "date": "2027-01-12",
+  "event": "General Assembly convenes",
   "type": "Legislature",
-  "url": "https://www.mpp.org/states/south-carolina/"
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
  },
  {
   "id": "e26",
@@ -267,7 +267,7 @@
   "id": "e34",
   "state": "US",
   "date": "2026-11-29",
-  "event": "DEA cutoff: registered and timely-applicant medical businesses may buy and sell only with each other. Partly stayed: on Nov. 25 the D.C. Circuit administratively stayed the guidance as it applies to timely applicants' state-licensed dealings with businesses that are neither registrants nor timely applicants, pending further order",
+  "event": "Cutoff in DEA's Oct. 30 guidance: registered and timely-applicant medical businesses may buy and sell only with each other. Partly stayed: on Nov. 25 the D.C. Circuit administratively stayed the guidance as it applies to timely applicants' state-licensed dealings with businesses that are neither registrants nor timely applicants, pending further order",
   "type": "Deadline",
   "url": "https://www.marijuanamoment.net/federal-court-pauses-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/"
  },
@@ -347,7 +347,7 @@
   "id": "e44",
   "state": "US",
   "date": "2026-11-24",
-  "event": "D.C. Circuit: businesses' replies due 4 p.m. on emergency motions to stay DEA's Nov. 29 guidance",
+  "event": "D.C. Circuit: businesses' replies due 4 p.m. on emergency motions to stay DEA's Oct. 30 guidance",
   "type": "Deadline",
   "url": "https://themarijuanaherald.com/2026/11/federal-appeals-court-orders-dea-to-respond-today-to-emergency-challenges-against-november-29-medical-marijuana-restrictions/"
  },
@@ -398,5 +398,421 @@
   "event": "Cannabis Control Commission begins treating hemp-derived products over the limits in its Bulletin 2026-7 (0.4 mg total THC per container for final products; 0.3% total THC, dry weight, for intermediates) as noncompliant, including website listings. Compliant pre-Dec. 11 stock listed by Dec. 4 may be held in a designated quarantine area, but not processed, moved, distributed or sold unless federal officials or the CCC allow it. Dates may change with federal delays or guidance",
   "type": "Effective date",
   "url": "https://files.constantcontact.com/aa09cd68901/d7a6590b-78bf-4ff4-a5ee-619892c13562.pdf?rdr=true"
+ },
+ {
+  "id": "e51",
+  "state": "MD",
+  "date": "2026-11-30",
+  "event": "Maryland Cannabis Administration's proposed rule amendments expected to print in the Maryland Register, opening a 30-day public comment period",
+  "type": "Regulatory",
+  "url": "https://cannabis.maryland.gov/Pages/Law.aspx"
+ },
+ {
+  "id": "e52",
+  "state": "RI",
+  "date": "2026-12-03",
+  "event": "Cannabis Advisory Board meeting, 2 p.m. (from the board's 2026 annual meeting notice)",
+  "type": "Board meeting",
+  "url": "https://ccc.ri.gov/sites/g/files/xkgbur991/files/2025-12/CAB%202026%20Annual%20Meeting%20Notice.pdf"
+ },
+ {
+  "id": "e53",
+  "state": "VT",
+  "date": "2026-12-08",
+  "event": "Deadline to be included on the register for the Cannabis Control Board's next meeting",
+  "type": "Deadline",
+  "url": "https://mailchi.mp/a527fd3870b2/ccb-weekly-meeting-announcement-week-of-18260768"
+ },
+ {
+  "id": "e54",
+  "state": "NY",
+  "date": "2026-12-14",
+  "event": "Cannabis Control Board meeting (New York City)",
+  "type": "Board meeting",
+  "url": "https://cannabis.ny.gov/cannabis-control-board-meetings"
+ },
+ {
+  "id": "e55",
+  "state": "RI",
+  "date": "2026-12-18",
+  "event": "Cannabis Control Commission meeting, 1 p.m. (from the commission's 2026 annual meeting notice)",
+  "type": "Board meeting",
+  "url": "https://ccc.ri.gov/sites/g/files/xkgbur991/files/2025-12/Cannabis%20Control%20Commission%202026%20Annual%20Meeting%20Notice.pdf"
+ },
+ {
+  "id": "e56",
+  "state": "MA",
+  "date": "2027-01-14",
+  "event": "Cannabis Control Commission public meeting, 10 a.m. (save the date)",
+  "type": "Board meeting",
+  "url": "https://masscannabiscontrol.com/events/cannabis-control-commission-public-meeting-january-14-2027/?occurrence=2027-01-14"
+ },
+ {
+  "id": "e57",
+  "state": "MA",
+  "date": "2027-02-02",
+  "event": "Cannabis Control Commission public meeting, 10 a.m. (save the date)",
+  "type": "Board meeting",
+  "url": "https://masscannabiscontrol.com/events/cannabis-control-commission-public-meeting-february-2-2027/?occurrence=2027-02-02"
+ },
+ {
+  "id": "e58",
+  "state": "MA",
+  "date": "2027-02-11",
+  "event": "Cannabis Control Commission public meeting, 10 a.m. (save the date)",
+  "type": "Board meeting",
+  "url": "https://masscannabiscontrol.com/events/cannabis-control-commission-public-meeting-february-11-2027/?occurrence=2027-02-11"
+ },
+ {
+  "id": "e59",
+  "state": "MA",
+  "date": "2027-02-25",
+  "event": "Cannabis Control Commission public meeting, 10 a.m. (save the date)",
+  "type": "Board meeting",
+  "url": "https://masscannabiscontrol.com/events/cannabis-control-commission-public-meeting-february-25-2027/?occurrence=2027-02-25"
+ },
+ {
+  "id": "e60",
+  "state": "AL",
+  "date": "2026-12-10",
+  "event": "Alabama Medical Cannabis Commission meeting, 1 p.m., State House, Montgomery",
+  "type": "Board meeting",
+  "url": "https://amcc.alabama.gov/meetings/"
+ },
+ {
+  "id": "e61",
+  "state": "AL",
+  "date": "2027-01-14",
+  "event": "Alabama Medical Cannabis Commission meeting, 1 p.m.",
+  "type": "Board meeting",
+  "url": "https://amcc.alabama.gov/meetings/"
+ },
+ {
+  "id": "e62",
+  "state": "AR",
+  "date": "2026-12-03",
+  "event": "Medical Marijuana Commission meeting, 2 p.m., Little Rock; agenda includes ownership transfers and third-party proposed rules",
+  "type": "Board meeting",
+  "url": "https://www.dfa.arkansas.gov/wp-content/uploads/MMC_Agenda12032026.pdf"
+ },
+ {
+  "id": "e63",
+  "state": "AR",
+  "date": "2027-01-07",
+  "event": "Medical Marijuana Commission meeting, 2 p.m.",
+  "type": "Board meeting",
+  "url": "https://www.dfa.arkansas.gov/event/mmc-meeting-january-07-2027/"
+ },
+ {
+  "id": "e64",
+  "state": "AR",
+  "date": "2027-02-04",
+  "event": "Medical Marijuana Commission meeting, 2 p.m.",
+  "type": "Board meeting",
+  "url": "https://www.dfa.arkansas.gov/event/mmc-meeting-february-04-2027/"
+ },
+ {
+  "id": "e65",
+  "state": "AR",
+  "date": "2027-01-11",
+  "event": "2027 regular session of the General Assembly begins",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e66",
+  "state": "FL",
+  "date": "2026-12-17",
+  "event": "Office of Medical Marijuana Use rule hearing, 9 a.m.–noon, Tallahassee, on proposed rules for delivery devices, harvest failures and wholesale transfers, and treatment-center advertising",
+  "type": "Hearing",
+  "url": "https://flrules.org/Gateway/View_notice.asp?id=31645685"
+ },
+ {
+  "id": "e67",
+  "state": "FL",
+  "date": "2027-01-05",
+  "event": "Gov.-elect Byron Donalds and Lt. Gov.-elect Bryan Avila sworn in",
+  "type": "Executive",
+  "url": "https://flvoicenews.com/donalds-names-inaugural-leadership-team-for-2027-one-florida-ceremony/"
+ },
+ {
+  "id": "e68",
+  "state": "FL",
+  "date": "2027-03-02",
+  "event": "2027 regular legislative session convenes (interim committee weeks begin Nov. 30)",
+  "type": "Legislature",
+  "url": "https://flvoicenews.com/florida-legislature-sets-interim-committee-schedule-ahead-of-2027-session/"
+ },
+ {
+  "id": "e69",
+  "state": "GA",
+  "date": "2026-12-09",
+  "event": "Georgia Access to Medical Cannabis Commission meeting, 4 p.m. (conference call and livestream)",
+  "type": "Board meeting",
+  "url": "https://www.gmcc.ga.gov/commission/meetings"
+ },
+ {
+  "id": "e71",
+  "state": "KY",
+  "date": "2027-01-05",
+  "event": "2027 General Assembly session begins",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e72",
+  "state": "MS",
+  "date": "2027-01-05",
+  "event": "2027 regular legislative session begins",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e73",
+  "state": "NC",
+  "date": "2026-12-15",
+  "event": "North Carolina Advisory Council on Cannabis meets, 1:30–5 p.m., Raleigh",
+  "type": "Board meeting",
+  "url": "https://ncdhhs.gov/about/department-initiatives/north-carolina-advisory-council-cannabis"
+ },
+ {
+  "id": "e74",
+  "state": "SC",
+  "date": "2027-01-13",
+  "event": "Gov.-elect Alan Wilson inaugurated",
+  "type": "Executive",
+  "url": "https://www.foxcarolina.com/2026/11/17/governor-elect-alan-wilson-begins-transition-governors-office/"
+ },
+ {
+  "id": "e75",
+  "state": "TN",
+  "date": "2026-12-11",
+  "event": "Medical Cannabis Commission meeting, 9 a.m. CST, Nashville",
+  "type": "Board meeting",
+  "url": "https://www.tn.gov/health/calendar/2026/12/11/tn-medical-cannabis-commission-meeting.html"
+ },
+ {
+  "id": "e76",
+  "state": "TN",
+  "date": "2027-01-12",
+  "event": "2027 legislative session convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e77",
+  "state": "TN",
+  "date": "2027-01-16",
+  "event": "Gov.-elect Marsha Blackburn sworn in",
+  "type": "Executive",
+  "url": "https://www.wsmv.com/2026/11/06/governor-elect-marsha-blackburn-reveals-transition-team-heres-who-know/"
+ },
+ {
+  "id": "e78",
+  "state": "VA",
+  "date": "2026-12-16",
+  "event": "Cannabis Control Authority Board of Directors meeting, 1 p.m.; the authority's timeline has the board voting on regulations in December",
+  "type": "Board meeting",
+  "url": "https://cca.virginia.gov/bod/cca-board-of-directors-meeting-december-2026"
+ },
+ {
+  "id": "e79",
+  "state": "VA",
+  "date": "2027-01",
+  "event": "Retail marijuana regulations published and effective (target in the Cannabis Control Authority's timeline)",
+  "type": "Regulatory",
+  "url": "https://cca.virginia.gov/business/licensing"
+ },
+ {
+  "id": "e80",
+  "state": "WV",
+  "date": "2027-01-13",
+  "event": "2027 regular legislative session begins",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e81",
+  "state": "MO",
+  "date": "2026-12-02",
+  "event": "Public comments close on the Division of Cannabis Regulation's proposed amendments to 19 CSR 100-1.070 and 1.100",
+  "type": "Deadline",
+  "url": "https://content.govdelivery.com/accounts/MODHSS/bulletins/42d722c"
+ },
+ {
+  "id": "e82",
+  "state": "OK",
+  "date": "2026-12-08",
+  "event": "OMMA public hearing on proposed permanent rules, 9 a.m., Capitol Room 535; written comments close 5 p.m.",
+  "type": "Hearing",
+  "url": "https://oklahoma.gov/omma/rules-and-legislation/public-comment.html"
+ },
+ {
+  "id": "e83",
+  "state": "NE",
+  "date": "2026-12-14",
+  "event": "Nebraska Medical Cannabis Commission public meeting, 1 p.m., Lincoln",
+  "type": "Board meeting",
+  "url": "https://mcc.nebraska.gov/about-us/events/2026/public-meeting-11"
+ },
+ {
+  "id": "e84",
+  "state": "MN",
+  "date": "2026-12-15",
+  "event": "Applications due for the Office of Cannabis Management's CanRenew community grants, 4:30 p.m.",
+  "type": "Deadline",
+  "url": "https://content.govdelivery.com/accounts/MNOCM/bulletins/432975e"
+ },
+ {
+  "id": "e85",
+  "state": "MI",
+  "date": "2026-12-17",
+  "event": "Cannabis Regulatory Agency quarterly public meeting, 9:30 a.m., Lansing (also on Zoom)",
+  "type": "Board meeting",
+  "url": "https://www.michigan.gov/cra/resources/agency-event-page/2026/12/17/cannabis-regulatory-agency-public-meeting"
+ },
+ {
+  "id": "e86",
+  "state": "MN",
+  "date": "2027-01-01",
+  "event": "Registered medical patients gain access to more products as medical and adult-use supply chains merge",
+  "type": "Effective date",
+  "url": "https://content.govdelivery.com/accounts/MNOCM/bulletins/432975e"
+ },
+ {
+  "id": "e87",
+  "state": "MN",
+  "date": "2027-01",
+  "event": "New cannabis event-organizer license and event-site registration applications open",
+  "type": "Regulatory",
+  "url": "https://content.govdelivery.com/accounts/MNOCM/bulletins/432975e"
+ },
+ {
+  "id": "e88",
+  "state": "MI",
+  "date": "2027-01-20",
+  "event": "All 2026 quarterly wholesale marijuana tax returns due",
+  "type": "Deadline",
+  "url": "https://www.michigan.gov/taxes/business-taxes/wholesale-marijuana-tax/service-expansion-for-wmt"
+ },
+ {
+  "id": "e89",
+  "state": "OK",
+  "date": "2027-01-22",
+  "event": "OMMA Advisory Council meeting",
+  "type": "Board meeting",
+  "url": "https://www.oklahoma.gov/omma/omma-advisory-council.html"
+ },
+ {
+  "id": "e90",
+  "state": "MN",
+  "date": "2027-01-12",
+  "event": "95th Minnesota Legislature convenes",
+  "type": "Legislature",
+  "url": "https://www.house.mn.gov/htv/schedule.asp"
+ },
+ {
+  "id": "e91",
+  "state": "NE",
+  "date": "2027-01-06",
+  "event": "110th Legislature, first session, convenes at 10 a.m.",
+  "type": "Legislature",
+  "url": "https://capitol.nebraska.gov/event/one-hundred-tenth-legislature-first-session-convenes/"
+ },
+ {
+  "id": "e92",
+  "state": "CA",
+  "date": "2026-12-08",
+  "event": "Cannabis Advisory Committee subcommittee on payment issues in the supply chain meets, 10 a.m. (teleconference; in-person comment available)",
+  "type": "Board meeting",
+  "url": "https://www.cannabis.ca.gov/posts/cannabis-advisory-committee-12-08-2026/"
+ },
+ {
+  "id": "e93",
+  "state": "CA",
+  "date": "2026-12-15",
+  "event": "Department of Cannabis Control public hearing on permanent rules letting combined medical and adult-use retailers hold separate licenses; written comments accepted through Dec. 14",
+  "type": "Hearing",
+  "url": "https://www.cannabis.ca.gov/cannabis-laws/rulemaking/"
+ },
+ {
+  "id": "e94",
+  "state": "NV",
+  "date": "2026-12-17",
+  "event": "Cannabis Compliance Board meeting, 9 a.m.",
+  "type": "Board meeting",
+  "url": "https://ccb.nv.gov/public-meetings"
+ },
+ {
+  "id": "e95",
+  "state": "NV",
+  "date": "2027-01-04",
+  "event": "Gov.-elect Aaron Ford inaugurated; his budget is due Jan. 18",
+  "type": "Executive",
+  "url": "https://www.fox5vegas.com/2026/11/17/aaron-ford-outlines-priorities-ahead-taking-office-nevada/"
+ },
+ {
+  "id": "e96",
+  "state": "NV",
+  "date": "2027-02-01",
+  "event": "84th Legislature begins",
+  "type": "Legislature",
+  "url": "https://www.leg.state.nv.us/App/Calendar/A/"
+ },
+ {
+  "id": "e97",
+  "state": "NM",
+  "date": "2027-01-01",
+  "event": "Gov.-elect Deb Haaland inaugurated",
+  "type": "Executive",
+  "url": "https://www.abqjournal.com/news/governor-elect-haaland-announces-transition-team-leaders-set-to-meet-with-lujan-grisham/3156931"
+ },
+ {
+  "id": "e98",
+  "state": "OR",
+  "date": "2026-12-17",
+  "event": "Oregon Liquor and Cannabis Commission meeting, Milwaukie",
+  "type": "Board meeting",
+  "url": "https://www.oregon.gov/olcc/Docs/commission_agendas/2026/Commission-Agenda-11.19.26.pdf"
+ },
+ {
+  "id": "e99",
+  "state": "UT",
+  "date": "2026-12-15",
+  "event": "Comments due on the Agriculture Department's proposed medical cannabis rules and the health department's repeal of its rules; the new rules may take effect as early as Dec. 22",
+  "type": "Deadline",
+  "url": "https://rules.utah.gov/wp-content/uploads/b20261115.pdf"
+ },
+ {
+  "id": "e100",
+  "state": "WA",
+  "date": "2026-12-10",
+  "event": "Liquor and Cannabis Board public hearing on proposed rules for cannabis retailer financial interest agreements, 1 p.m.",
+  "type": "Hearing",
+  "url": "https://lcb.wa.gov/publichearings"
+ },
+ {
+  "id": "e101",
+  "state": "WA",
+  "date": "2026-12-17",
+  "event": "Liquor and Cannabis Board public hearing on proposed rules for cannabis producer cooperatives, 1 p.m.",
+  "type": "Hearing",
+  "url": "https://lcb.wa.gov/publichearings"
+ },
+ {
+  "id": "e102",
+  "state": "CO",
+  "date": "2027-01-11",
+  "event": "2027 General Assembly convenes",
+  "type": "Legislature",
+  "url": "https://www.coloradopolitics.com/2026/04/21/colorado-lawmakers-set-jan-11-start-date-for-2027-general-assembly/"
+ },
+ {
+  "id": "e103",
+  "state": "US",
+  "date": "2026-12-10",
+  "event": "Comments due on DEA's proposed 2027 aggregate production quotas for Schedule I and II controlled substances",
+  "type": "Deadline",
+  "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22843/proposed-aggregate-production-quotas-for-schedule-i-and-ii-controlled-substances-and-assessment-of"
  }
 ]
