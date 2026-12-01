@@ -113,6 +113,7 @@
 .ct-news li:last-child{border-bottom:0}
 .ct-nhead{font-weight:800;color:var(--color-fg);font-size:1.05rem;line-height:1.3}
 .ct-nsum{margin:5px 0;max-width:78ch;line-height:1.45}
+.ct-nmonth{display:block;font:inherit;width:100%;max-width:440px;padding:9px 12px;border:1px solid var(--color-border-line);background:var(--color-panel);color:var(--color-fg);border-radius:var(--cds-radius);margin:0 0 10px}
 .ct-nsearch{font:inherit;width:100%;max-width:440px;padding:9px 12px;border:1px solid var(--color-border-line);background:var(--color-panel);color:var(--color-fg);border-radius:var(--cds-radius);margin:0 0 6px}
 .ct-help{background:var(--color-bg);border-left:3px solid var(--ct-accent);padding:8px 12px;margin:0 0 14px;max-width:78ch}
 .ct-more{margin-top:12px}
@@ -172,6 +173,7 @@
       <h2>Federal cannabis news</h2>
       <p class="ct-help">News about Congress, the White House, the DEA and other national agencies. <b>Click a bold headline</b> to read the full story on the news site (it opens in a new tab). The short paragraph under each headline tells you what the story is about. Newest stories are at the top. To see news for one state, pick the state from the menu above or click it on the map.</p>
       <input type="search" class="ct-nsearch" data-scope="fed" placeholder="Search federal news (for example: hemp, banking, DEA)" aria-label="Search federal news">
+      <select class="ct-nmonth" data-scope="fed" aria-label="Show federal news from one month"></select>
       <ul class="ct-news" data-draw="fed-news-all" data-source="news"></ul>
     </div>
     <div class="ct-card" id="fed-cal-pane" data-pane="fed-cal" hidden>
@@ -273,6 +275,7 @@
         <h3>Cannabis news: <span data-draw="st-news-name" data-source="states"></span></h3>
         <p class="ct-help">News about cannabis laws and politics in this state. <b>Click a bold headline</b> to read the full story on the news site (it opens in a new tab). The short paragraph under each headline tells you what the story is about. Newest stories are at the top.</p>
         <input type="search" class="ct-nsearch" data-scope="st" placeholder="Search this state's news" aria-label="Search this state's news">
+        <select class="ct-nmonth" data-scope="st" aria-label="Show this state's news from one month"></select>
         <ul class="ct-news" data-draw="st-news-all" data-source="news"></ul>
       </div>
       <div class="ct-card" id="st-cal-pane" data-pane="st-cal" hidden>
@@ -412,8 +415,8 @@
   });
   window.ctOpen = function(code){
     if((code || null) !== window.ctState){
-      window.ctTab.st = 'overview'; window.ctNewsQ.st = ''; window.ctCalMonth.st = null;
-      document.querySelectorAll('.ct-nsearch[data-scope="st"]').forEach((i) => { i.value = ''; });
+      window.ctTab.st = 'overview'; window.ctNewsQ.st = ''; window.ctNewsMonth.st = ''; window.ctCalMonth.st = null;
+      document.querySelectorAll('.ct-nsearch[data-scope="st"]').forEach((i) => { i.value = ''; }); document.querySelectorAll('.ct-nmonth[data-scope="st"]').forEach((i) => { i.value = ''; });
     }
     window.ctState = code || null;
     window.ctMuni = null;
@@ -437,6 +440,7 @@
 
   window.ctTab = {fed: 'overview', st: 'overview'};
   window.ctNewsQ = {fed: '', st: ''};
+  window.ctNewsMonth = {fed: '', st: ''};
   window.ctCalMonth = {fed: null, st: null};
   window.ctDismissed = new Set();
   try { JSON.parse(localStorage.getItem('ct-coming-closed') || '[]').forEach((k) => window.ctDismissed.add(k)); } catch(e) {}
@@ -477,6 +481,10 @@
   document.querySelectorAll('.ct-nsearch').forEach((inp) => inp.addEventListener('input', () => {
     window.ctNewsQ[inp.dataset.scope] = inp.value.trim().toLowerCase();
     dash.draw(inp.dataset.scope === 'fed' ? 'fed-news-all' : 'st-news-all');
+  }));
+  document.querySelectorAll('.ct-nmonth').forEach((sel) => sel.addEventListener('change', () => {
+    window.ctNewsMonth[sel.dataset.scope] = sel.value;
+    dash.draw(sel.dataset.scope === 'fed' ? 'fed-news-all' : 'st-news-all');
   }));
   const closeComing = () => { const k = window.ctComingKey(window.ctState); if(k){ window.ctDismissed.add(k); saveDismissed(); } window.ctPanes(); window.scrollTo({top: 0}); };
   document.querySelectorAll('#st-coming-x, #st-coming-done').forEach((b) => b.addEventListener('click', closeComing));
@@ -669,11 +677,24 @@
   window.ctNewsAll = function(el, code, q){
     if(dash.data('news').status !== 'ok'){ el.replaceChildren(); return; }
     let rows = window.ctNewsRows(code);
+    const scope = code === 'US' ? 'fed' : 'st';
+    const counts = d3.rollup(rows.filter((r) => /^\d{4}-\d{2}/.test(r.date || '')), (v) => v.length, (r) => r.date.slice(0, 7));
+    const months = [...counts.keys()].sort(d3.descending);
+    if(window.ctNewsMonth[scope] && !counts.has(window.ctNewsMonth[scope])) window.ctNewsMonth[scope] = '';
+    const month = window.ctNewsMonth[scope];
+    const monthName = (ym) => new Date(Date.UTC(+ym.slice(0, 4), +ym.slice(5, 7) - 1, 1)).toLocaleString('en-US', {month: 'long', year: 'numeric', timeZone: 'UTC'});
+    document.querySelectorAll('.ct-nmonth[data-scope="' + scope + '"]').forEach((sel) => {
+      const opt = (v, t) => { const o = document.createElement('option'); o.value = v; o.textContent = t; return o; };
+      sel.replaceChildren(opt('', 'All months (' + rows.length + ')'), ...months.map((m) => opt(m, monthName(m) + ' (' + counts.get(m) + ')')));
+      sel.value = month;
+      sel.hidden = months.length < 2;
+    });
+    if(month) rows = rows.filter((r) => String(r.date || '').slice(0, 7) === month);
     if(q) rows = rows.filter((r) => (r.headline + ' ' + (r.summary || '') + ' ' + (r.source || '')).toLowerCase().includes(q));
     el.replaceChildren(...rows.map(window.ctNewsItem));
     if(!rows.length){
       const li = document.createElement('li'); li.className = 'ct-empty';
-      li.textContent = q ? 'No stories match “' + q + '”. Try a different word, or clear the search box.' : 'No news stories for this state yet. The regulator’s website, linked on the Overview tab, is the best place to check.';
+      li.textContent = q ? 'No stories match “' + q + '”' + (month ? ' in ' + monthName(month) : '') + '. Try a different word, pick “All months”, or clear the search box.' : 'No news stories for this state yet. The regulator’s website, linked on the Overview tab, is the best place to check.';
       el.appendChild(li);
     }
   };
