@@ -1310,5 +1310,13 @@
   "event": "2027 legislative session convenes",
   "type": "Legislature",
   "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e168",
+  "state": "US",
+  "date": "2026-12-04",
+  "event": "U.S. Supreme Court conference: justices are scheduled to consider a petition in Chapman v. United States (No. 26-6002) asking whether the smell of cannabis alone gives police probable cause to search a car",
+  "type": "Hearing",
+  "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-6002.html"
  }
 ]
