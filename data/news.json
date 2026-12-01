@@ -25,12 +25,12 @@
   "id": "n3",
   "state": "US",
   "date": "2026-11-13",
-  "headline": "First phase of the federal hemp ban (synthetic cannabinoids) took effect Nov 12",
+  "headline": "First phase of the federal hemp ban (cannabinoids the plant cannot naturally produce) took effect Nov 12",
   "source": "Marijuana Moment",
   "url": "https://www.marijuanamoment.net/first-phase-of-renewed-federal-hemp-product-ban-takes-effect-as-industry-pushes-congress-for-regulatory-alternative/",
   "states": "US",
   "playerIds": "",
-  "summary": "The first part of the new federal hemp rules, a ban on synthetic cannabinoids in hemp products, started Nov. 12. The hemp industry is pushing Congress to regulate products instead of banning them."
+  "summary": "The first part of the new federal hemp rules, which excludes products with cannabinoids the plant cannot naturally produce, started Nov. 12. The hemp industry is pushing Congress to regulate products instead of banning them."
  },
  {
   "id": "n4",
@@ -118,7 +118,7 @@
   "url": "https://vicentellp.com/insights/federal-hemp-definition-change-delay/",
   "states": "US",
   "playerIds": "p1",
-  "summary": "Congress pushed back part of the new federal hemp rules. The ban on synthetic cannabinoids started Nov. 12, 2026, but the new total-THC limit and per-container cap now start Dec. 11, 2026."
+  "summary": "Congress pushed back most of the new federal hemp rules. Only the exclusion of cannabinoids the plant cannot naturally produce started Nov. 12, 2026; the total-THC limits, per-container cap and other exclusions now start Dec. 11, 2026."
  },
  {
   "id": "n12",
@@ -1758,5 +1758,104 @@
   "states": "OR",
   "playerIds": "",
   "summary": "OLCC draft rules would open a 45-day application window when a license category falls to or below its population threshold, with random selection if applicants exceed open slots."
+ },
+ {
+  "id": "n166",
+  "state": "US",
+  "date": "2026-11-30",
+  "headline": "GOP senators push back on White House request to revise hemp-THC ban, threatening year-end funding bill",
+  "source": "Newsmax (via Yahoo News)",
+  "url": "https://www.yahoo.com/news/politics/articles/gop-hemp-fight-threatens-end-163417786.html",
+  "states": "US",
+  "playerIds": "",
+  "summary": "Newsmax reports GOP senators are resisting a White House funding request to revise the hemp-THC ban; Politico reported the administration sought to keep nonintoxicating CBD products available. Sen. Cotton warned another delay could threaten the bill."
+ },
+ {
+  "id": "n167",
+  "state": "US",
+  "date": "2026-12-01",
+  "headline": "Senate Democrats choose between Schumer and Van Hollen in secret-ballot leader vote",
+  "source": "Associated Press (via WPXI)",
+  "url": "https://www.wpxi.com/news/politics/schumer-van-hollen/IVV5GGFPNE6YRD4O3YSLNFCVMU/",
+  "states": "US",
+  "playerIds": "p5,p6",
+  "summary": "Senate Democrats meet privately Tuesday to pick their leader for the new majority. AP reports Schumer is favored, with more than 15 public commitments to Van Hollen's six."
+ },
+ {
+  "id": "n168",
+  "state": "MA",
+  "date": "2026-11-25",
+  "headline": "Cannabis Control Commission issues bulletin on how licensees can add drive-thru sales",
+  "source": "Massachusetts Cannabis Control Commission",
+  "url": "https://masscannabiscontrol.com/2026/11/bulletin-drive-thru-operations-november-25-2026/",
+  "states": "MA",
+  "playerIds": "",
+  "summary": "Following its Nov. 17 vote allowing drive-thrus, the commission told dispensaries to request approval through an alternative security provision filing, with floor plans, security plans, camera footage, municipal awareness and operating procedures."
+ },
+ {
+  "id": "n169",
+  "state": "MD",
+  "date": "2026-11-30",
+  "headline": "Maryland Cannabis Administration's proposed rule changes printed; public comments accepted through Dec. 30",
+  "source": "Maryland Register",
+  "url": "https://dsd.maryland.gov/MDRIssues/5324/Assembled.aspx",
+  "states": "MD",
+  "playerIds": "",
+  "summary": "The Maryland Register printed the administration's proposed amendments (including sniff jars, larger micro-dispensary staffs and allergen labeling, per the agency), opening comment through Dec. 30; no hearing is scheduled."
+ },
+ {
+  "id": "n170",
+  "state": "NJ",
+  "date": "2026-11-25",
+  "headline": "Cannabis Regulatory Commission reminds businesses of advertising limits during the holidays",
+  "source": "New Jersey Cannabis Regulatory Commission",
+  "url": "https://content.govdelivery.com/accounts/NJCANNABIS/bulletins/431f301",
+  "states": "NJ",
+  "playerIds": "",
+  "summary": "The commission sent licensees a holiday checklist: no imagery appealing to people under 21, and event sponsorships only where no more than 20 percent of the audience is expected to be under 21."
+ },
+ {
+  "id": "n171",
+  "state": "GA",
+  "date": "2026-11-30",
+  "headline": "Georgia regulators set Dec. 9 vote on more medical cannabis dispensary licenses",
+  "source": "The Marijuana Herald",
+  "url": "https://themarijuanaherald.com/2026/11/georgia-regulators-schedule-december-9-vote-on-additional-medical-marijuana-dispensary-licenses/",
+  "states": "GA",
+  "playerIds": "",
+  "summary": "The Georgia Access to Medical Cannabis Commission will vote Dec. 9 on issuing more dispensary licenses to licensed producers, after a Nov. 16-20 application window. Georgia has 28 licensed dispensaries."
+ },
+ {
+  "id": "n172",
+  "state": "WI",
+  "date": "2026-11-30",
+  "headline": "Wisconsin Democrats weigh a broad legalization bill versus a narrower hemp bill first",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/wisconsin-democrats-weigh-options-for-marijuana-and-hemp-legislation-in-caucus-meeting/",
+  "states": "WI",
+  "playerIds": "",
+  "summary": "Incoming Senate Majority Leader Dianne Hesselbein says Democrats discussed cannabis in caucus and are weighing a broad adult-use and medical bill with hemp guardrails against a narrower hemp bill first."
+ },
+ {
+  "id": "n173",
+  "state": "IA",
+  "date": "2026-11-25",
+  "headline": "Iowa finalizes rule letting out-of-state patients join its medical cannabidiol program from Jan. 1",
+  "source": "Iowa Administrative Bulletin (Iowa HHS, ARC 0786D)",
+  "url": "https://www.legis.iowa.gov/docs/aco/arc/0786D.pdf",
+  "states": "IA,NE",
+  "playerIds": "",
+  "summary": "Iowa HHS adopted rules implementing HF 990 that drop the Iowa-residency requirement for medical cannabidiol patients and restore a $25 veterans' fee. The department expects mostly Nebraska residents to sign up. Effective Jan. 1, 2027."
+ },
+ {
+  "id": "n174",
+  "state": "CO",
+  "date": "2026-11-30",
+  "headline": "Ayr Wellness agrees to buy Colorado edibles maker Wana",
+  "source": "The Marijuana Herald",
+  "url": "https://themarijuanaherald.com/2026/11/ayr-wellness-to-acquire-wana-one-of-north-americas-largest-marijuana-edibles-brands/",
+  "states": "CO",
+  "playerIds": "",
+  "summary": "Multistate operator Ayr Wellness will acquire Wana, a major edibles brand. Wana keeps its brand and its Boulder, Colorado headquarters and production site. Terms were not disclosed; regulators must approve."
  }
 ]

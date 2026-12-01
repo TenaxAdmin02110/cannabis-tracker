@@ -43,7 +43,7 @@
   "governor": "Katie Hobbs (D), re-elected",
   "regulator": "Arizona Dept. of Health Services",
   "regulatorUrl": "https://www.azdhs.gov/licensing/marijuana/",
-  "outlook": "Repeal threat faded in May 2026 when its sponsor dropped the initiative.",
+  "outlook": "Repeal threat faded in May 2026 when its sponsor dropped the initiative. Legislature convenes Jan. 11, 2027; no marijuana bills among the first 10 prefiled bills.",
   "col": 2,
   "row": 5
  },
@@ -67,7 +67,7 @@
   "governor": "Phil Weiser (D), governor-elect",
   "regulator": "Marijuana Enforcement Division",
   "regulatorUrl": "https://med.colorado.gov/",
-  "outlook": "Mature market; revised marijuana rules took effect Nov 1, 2026.",
+  "outlook": "Mature market; revised MED rules took effect Nov. 1, 2026. Lawmakers convene Jan. 11 and Gov.-elect Weiser takes office Jan. 12.",
   "col": 3,
   "row": 4
  },
@@ -79,7 +79,7 @@
   "governor": "Ned Lamont (D), re-elected",
   "regulator": "Dept. of Consumer Protection / Social Equity Council",
   "regulatorUrl": "https://portal.ct.gov/cannabis",
-  "outlook": "2026 session made the biggest changes since legalization; hemp rules tighten Dec 1, 2026.",
+  "outlook": "2026 session made the biggest changes since legalization; from Dec. 1, 2026, hemp manufacturers may make CBG, CBN and intermediate hemp derivatives only for sale to licensed cannabis producers, cultivators, micro-cultivators and manufacturers (and, for intermediate derivatives, infused-beverage makers). A legislative cannabis working group reports by Jan. 1, 2027.",
   "col": 10,
   "row": 3
  },
@@ -139,7 +139,7 @@
   "governor": "Josh Green (D), re-elected",
   "regulator": "Dept. of Health – Medical Cannabis",
   "regulatorUrl": "https://health.hawaii.gov/medicalcannabis/",
-  "outlook": "2026 adult-use and constitutional-amendment bills did not pass; likely back in 2027.",
+  "outlook": "2026 adult-use and constitutional-amendment bills did not pass; likely back in 2027. The Legislature convenes Jan. 20, 2027.",
   "col": 0,
   "row": 7
  },
@@ -147,7 +147,7 @@
   "code": "IA",
   "name": "Iowa",
   "status": "Medical only",
-  "statusNote": "Limited low-THC medical program (Iowa Code ch. 124E): licensed dispensaries, generally up to 4.5 g THC per 90 days; a 2026 law doubled dispensaries.",
+  "statusNote": "Limited low-THC medical program (Iowa Code ch. 124E): licensed dispensaries, generally up to 4.5 g THC per 90 days; a 2026 law (HF 990) raised the dispensary license cap to ten, and under a new rule nonresidents may register from Jan. 1, 2027.",
   "governor": "Rob Sand (D), governor-elect",
   "regulator": "Iowa HHS – Medical Cannabidiol Program",
   "regulatorUrl": "https://hhs.iowa.gov/",
@@ -175,7 +175,7 @@
   "governor": "JB Pritzker (D), re-elected",
   "regulator": "IDFPR / Cannabis Regulation Oversight Officer",
   "regulatorUrl": "https://cannabis.illinois.gov/",
-  "outlook": "State leaders want the federal hemp ban to proceed; state hemp rules tied up in court.",
+  "outlook": "State leaders want the federal hemp ban to proceed; Illinois hemp limits were scheduled to begin Nov. 12, and on Nov. 19 a judge denied a temporary restraining order against parts of the state law.",
   "col": 6,
   "row": 2
  },
@@ -317,9 +317,9 @@
   "status": "Retail",
   "statusNote": "Adult-use legal since 2020.",
   "governor": "Greg Gianforte (R)",
-  "regulator": "Dept. of Revenue – Cannabis Control Division",
-  "regulatorUrl": "https://mtrevenue.gov/cannabis/",
-  "outlook": "No major 2026 policy shifts found.",
+  "regulator": "Dept. of Revenue – Cannabis & Alcohol Regulation Division",
+  "regulatorUrl": "https://revenue.mt.gov/card/cannabis/",
+  "outlook": "No major 2026 policy shifts. The 70th Legislature convenes Jan. 4, 2027 for a 90-day session.",
   "col": 3,
   "row": 2
  },
@@ -330,7 +330,7 @@
   "statusNote": "No medical program (tribal market only).",
   "governor": "Josh Stein (D)",
   "regulator": "Governor's Advisory Council on Cannabis",
-  "regulatorUrl": "",
+  "regulatorUrl": "https://www.ncdhhs.gov/about/department-initiatives/north-carolina-advisory-council-cannabis",
   "outlook": "Democrats' new House leadership puts decriminalization and medical on the 2027 table.",
   "col": 7,
   "row": 5
@@ -583,7 +583,7 @@
   "governor": "David Crowley (D), governor-elect",
   "regulator": "None (no program)",
   "regulatorUrl": "",
-  "outlook": "Democrats won the governorship and both chambers; leaders say legalization will pass in 2027.",
+  "outlook": "Democrats won the governorship and both chambers and want to legalize in 2027; they are weighing a broad bill against a narrower hemp bill first.",
   "col": 6,
   "row": 1
  },

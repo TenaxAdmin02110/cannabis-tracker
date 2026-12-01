@@ -59,9 +59,9 @@
   "id": "e8",
   "state": "CT",
   "date": "2026-12-01",
-  "event": "Hemp-derived products fall under expanded cannabis rules",
+  "event": "Public Act 26-8 hemp provisions start: hemp manufacturers may make CBG, CBN and approved manufactured cannabinoids only for sale to licensed cannabis producers, cultivators, micro-cultivators and product or food-and-beverage manufacturers, which must treat them as cannabis; intermediate hemp derivatives may also be sold to infused-beverage manufacturers",
   "type": "Effective date",
-  "url": "https://www.cbia.com/?p=177261"
+  "url": "https://prdext2.cga.ct.gov/2026/act/Pa/pdf/2026PA-00008-R00HB-05350-PA.PDF"
  },
  {
   "id": "e9",
@@ -146,10 +146,10 @@
  {
   "id": "e19",
   "state": "NH",
-  "date": "2027-01",
-  "event": "Rep. Jared Sullivan's legalization bill expected",
+  "date": "Pending",
+  "event": "Rep. Jared Sullivan's legalization bill (legislative service request filed) expected in the 2027 session",
   "type": "Legislature",
-  "url": "https://www.nhpr.org/politics/2026-11-13/marijuana-cannabis-legalization-legislation-democrats-newhampshire"
+  "url": "https://www.marijuanamoment.net/bipartisan-new-hampshire-lawmakers-file-marijuana-legalization-and-psychedelics-bill-requests-for-2027/"
  },
  {
   "id": "e20",
@@ -178,10 +178,10 @@
  {
   "id": "e23",
   "state": "IA",
-  "date": "2027-01",
-  "event": "Gov. Sand takes office; legalization proposal expected",
+  "date": "2027-01-12",
+  "event": "Gov.-elect Rob Sand takes office",
   "type": "Executive",
-  "url": "https://www.marijuanamoment.net/dea-rejects-cannabis-business-registrations-in-multiple-states-newsletter-november-12-2026/"
+  "url": "https://2026governortracker.bhfs.com/"
  },
  {
   "id": "e24",
@@ -403,9 +403,9 @@
   "id": "e51",
   "state": "MD",
   "date": "2026-11-30",
-  "event": "Maryland Cannabis Administration's proposed rule amendments expected to print in the Maryland Register, opening a 30-day public comment period",
+  "event": "Maryland Cannabis Administration's proposed COMAR 14.17 amendments [26-223-P] printed in the Maryland Register (Vol. 53, Issue 24); comments accepted through Dec. 30, 2026; no hearing scheduled",
   "type": "Regulatory",
-  "url": "https://cannabis.maryland.gov/Pages/Law.aspx"
+  "url": "https://dsd.maryland.gov/MDRIssues/5324/Assembled.aspx"
  },
  {
   "id": "e52",
@@ -547,7 +547,7 @@
   "id": "e69",
   "state": "GA",
   "date": "2026-12-09",
-  "event": "Georgia Access to Medical Cannabis Commission meeting, 4 p.m. (conference call and livestream)",
+  "event": "Georgia Access to Medical Cannabis Commission meeting, 4 p.m. (conference call and livestream); agenda includes a vote on issuing dispensing licenses to production licensees",
   "type": "Board meeting",
   "url": "https://www.gmcc.ga.gov/commission/meetings"
  },
@@ -707,7 +707,7 @@
   "id": "e90",
   "state": "MN",
   "date": "2027-01-12",
-  "event": "95th Minnesota Legislature convenes",
+  "event": "95th Minnesota Legislature convenes at noon",
   "type": "Legislature",
   "url": "https://www.house.mn.gov/htv/schedule.asp"
  },
@@ -822,5 +822,493 @@
   "event": "Colorado Department of Agriculture Hemp Advisory Committee meeting, 1–3 p.m. (virtual; agenda to be posted a few days before)",
   "type": "Board meeting",
   "url": "https://ag.colorado.gov/events/hemp-advisory-committee-meeting-december-2026"
+ },
+ {
+  "id": "e106",
+  "state": "US",
+  "date": "Pending",
+  "event": "DEA to publish a separate Federal Register notice proposing production quotas for Schedule III medical marijuana, marijuana extract and natural delta-9 THC (drug codes 7362, 7353, 7386)",
+  "type": "Regulatory",
+  "url": "https://www.marijuanamoment.net/dea-adjusts-cannabis-related-and-psychedelic-drug-production-quotas-for-2026-while-reviewing-medical-marijuana-levels/"
+ },
+ {
+  "id": "e107",
+  "state": "US",
+  "date": "2026-12-23",
+  "event": "Comments due to SAMHSA on proposed 2027 National Survey on Drug Use and Health changes, including asking about 'using' rather than 'smoking' marijuana",
+  "type": "Deadline",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23788.htm"
+ },
+ {
+  "id": "e108",
+  "state": "MD",
+  "date": "2026-12-30",
+  "event": "Public comment deadline on the Maryland Cannabis Administration's proposed COMAR 14.17 amendments [26-223-P] and the Office of Social Equity's proposed Social Equity Partnership Grant Program changes [26-211-P]; no public hearing scheduled",
+  "type": "Deadline",
+  "url": "https://dsd.maryland.gov/MDRIssues/5324/Assembled.aspx"
+ },
+ {
+  "id": "e109",
+  "state": "RI",
+  "date": "2026-12-11",
+  "event": "Hemp licensees must report any hemp-derived products made, processed, distributed or sold between Dec. 4 and Dec. 11 on a supplemental quarantine document, due Dec. 11 (in addition to the quarantine document due Dec. 4)",
+  "type": "Deadline",
+  "url": "https://files.constantcontact.com/aa09cd68901/c8778bc4-0483-4ea5-8d91-a2f7f8f69adf.pdf?rdr=true"
+ },
+ {
+  "id": "e110",
+  "state": "RI",
+  "date": "2026-12-13",
+  "event": "Public comment period closes on the Cannabis Control Commission's proposed amendment to 560-RICR-10-10-2 (home delivery hours expanded from 8 a.m.-8 p.m. to 7 a.m.-11 p.m.; seed-to-sale administrator clarification)",
+  "type": "Regulatory",
+  "url": "https://rules.sos.ri.gov/Promulgations/part/560-10-10-2"
+ },
+ {
+  "id": "e111",
+  "state": "CT",
+  "date": "2027-01-01",
+  "event": "Deadline for the legislature's new cannabis regulatory working group (Public Act 26-8, sec. 48) to report findings and recommendations to the General Law (consumer protection) committee",
+  "type": "Deadline",
+  "url": "https://prdext2.cga.ct.gov/2026/act/Pa/pdf/2026PA-00008-R00HB-05350-PA.PDF"
+ },
+ {
+  "id": "e112",
+  "state": "ME",
+  "date": "2026-12-02",
+  "event": "133rd Maine Legislature convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e113",
+  "state": "CT",
+  "date": "2027-01-06",
+  "event": "2027 Connecticut General Assembly session convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e114",
+  "state": "MA",
+  "date": "2027-01-06",
+  "event": "2027 Massachusetts legislative session convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e115",
+  "state": "NH",
+  "date": "2027-01-06",
+  "event": "2027 New Hampshire legislative session convenes; legalization bill requests from Rep. Jared Sullivan and others pending",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e116",
+  "state": "NY",
+  "date": "2027-01-06",
+  "event": "2027 New York legislative session convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e117",
+  "state": "VT",
+  "date": "2027-01-06",
+  "event": "2027 Vermont legislative session convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e118",
+  "state": "RI",
+  "date": "2027-01-05",
+  "event": "2027 Rhode Island General Assembly session convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e119",
+  "state": "DE",
+  "date": "2027-01-12",
+  "event": "2027 Delaware General Assembly session convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e120",
+  "state": "NJ",
+  "date": "2027-01-12",
+  "event": "2027 New Jersey legislative session convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e121",
+  "state": "MD",
+  "date": "2027-01-13",
+  "event": "2027 Maryland General Assembly session convenes (90 days, to April 12)",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e122",
+  "state": "AL",
+  "date": "2026-12-01",
+  "event": "Prefiling opens for the 2027 legislative session",
+  "type": "Legislature",
+  "url": "https://www.multistate.us/resources/2027-legislative-session-dates"
+ },
+ {
+  "id": "e123",
+  "state": "SC",
+  "date": "2026-12-08",
+  "event": "General Assembly organization days for the 2027 session (Dec. 8-9)",
+  "type": "Legislature",
+  "url": "https://www.multistate.us/resources/2027-legislative-session-dates"
+ },
+ {
+  "id": "e124",
+  "state": "SC",
+  "date": "2026-12-10",
+  "event": "Bill prefiling date for the 2027 session",
+  "type": "Legislature",
+  "url": "https://www.multistate.us/resources/2027-legislative-session-dates"
+ },
+ {
+  "id": "e125",
+  "state": "GA",
+  "date": "2027-01-11",
+  "event": "2027 session of the General Assembly convenes (40 legislative days)",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e126",
+  "state": "AL",
+  "date": "2027-01-12",
+  "event": "Legislature's organizational session",
+  "type": "Legislature",
+  "url": "https://www.multistate.us/resources/2027-legislative-session-dates"
+ },
+ {
+  "id": "e127",
+  "state": "OK",
+  "date": "2027-01-14",
+  "event": "Bill introduction deadline (House and Senate) for the 2027 session",
+  "type": "Deadline",
+  "url": "https://www.multistate.us/resources/2027-legislative-session-dates"
+ },
+ {
+  "id": "e128",
+  "state": "OK",
+  "date": "2027-02-01",
+  "event": "2027 legislative session convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e130",
+  "state": "TX",
+  "date": "2027-03-12",
+  "event": "Bill-filing deadline for the 90th Legislature",
+  "type": "Deadline",
+  "url": "https://www.multistate.us/resources/2027-legislative-session-dates"
+ },
+ {
+  "id": "e131",
+  "state": "LA",
+  "date": "2027-04-12",
+  "event": "2027 regular legislative session convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e132",
+  "state": "IA",
+  "date": "2027-01-01",
+  "event": "Iowa medical cannabidiol rule changes take effect: residency requirement removed so qualified nonresidents may register; $25 veterans' application fee restored (ARC 0786D)",
+  "type": "Effective date",
+  "url": "https://www.legis.iowa.gov/docs/aco/arc/0786D.pdf"
+ },
+ {
+  "id": "e133",
+  "state": "IA",
+  "date": "2027-01-11",
+  "event": "Iowa legislative session begins",
+  "type": "Legislature",
+  "url": "https://www.kttc.com/2026/11/09/iowa-governor-elect-rob-sand-names-3-team-says-compromise-is-only-option-with-republican-majorities/"
+ },
+ {
+  "id": "e134",
+  "state": "ND",
+  "date": "2026-12-18",
+  "event": "Deadline for North Dakota legislators to prefile bills for the 2027 session",
+  "type": "Deadline",
+  "url": "https://ndlegis.gov/sites/default/files/resource/70-2027/legislative-deadlines/2027-legislative-deadlines.pdf"
+ },
+ {
+  "id": "e135",
+  "state": "ND",
+  "date": "2027-01-05",
+  "event": "70th Legislative Assembly regular session begins (State of the State address)",
+  "type": "Legislature",
+  "url": "https://ndlegis.gov/sites/default/files/resource/70-2027/legislative-deadlines/2027-legislative-deadlines.pdf"
+ },
+ {
+  "id": "e136",
+  "state": "ND",
+  "date": "2027-02-26",
+  "event": "Crossover deadline for bills in the North Dakota Legislature",
+  "type": "Deadline",
+  "url": "https://ndlegis.gov/sites/default/files/resource/70-2027/legislative-deadlines/2027-legislative-deadlines.pdf"
+ },
+ {
+  "id": "e137",
+  "state": "SD",
+  "date": "2027-01-12",
+  "event": "South Dakota Legislature's 102nd session begins",
+  "type": "Legislature",
+  "url": "https://sdlegislature.gov/api/Sessions"
+ },
+ {
+  "id": "e138",
+  "state": "OH",
+  "date": "2027-01-11",
+  "event": "Gov.-elect Amy Acton inaugurated",
+  "type": "Executive",
+  "url": "https://2026governortracker.bhfs.com/"
+ },
+ {
+  "id": "e139",
+  "state": "MI",
+  "date": "2027-01-01",
+  "event": "Gov.-elect Jocelyn Benson takes office",
+  "type": "Executive",
+  "url": "https://2026governortracker.bhfs.com/"
+ },
+ {
+  "id": "e140",
+  "state": "MN",
+  "date": "2027-01-04",
+  "event": "Gov.-elect Amy Klobuchar inaugurated",
+  "type": "Executive",
+  "url": "https://2026governortracker.bhfs.com/"
+ },
+ {
+  "id": "e141",
+  "state": "WI",
+  "date": "2027-01-04",
+  "event": "Gov.-elect David Crowley inaugurated",
+  "type": "Executive",
+  "url": "https://2026governortracker.bhfs.com/"
+ },
+ {
+  "id": "e142",
+  "state": "CA",
+  "date": "2026-12-07",
+  "event": "California Legislature convenes the 2027-28 session (organizational day)",
+  "type": "Legislature",
+  "url": "https://www.multistate.us/resources/2027-legislative-session-dates"
+ },
+ {
+  "id": "e143",
+  "state": "WA",
+  "date": "2026-12-02",
+  "event": "Liquor and Cannabis Board meeting, 10 a.m.: board weighs a batch of cannabis rules petitions on the CCRS traceability system",
+  "type": "Board meeting",
+  "url": "https://lcb.wa.gov/sites/default/files/2026-11/12-2-2026-BOARDMEETINGAGENDA.pdf"
+ },
+ {
+  "id": "e144",
+  "state": "OR",
+  "date": "2027-01-01",
+  "event": "HB 4142 takes effect: need for hospice, palliative or comfort care becomes a qualifying condition for a medical marijuana card",
+  "type": "Effective date",
+  "url": "https://www.oregon.gov/oha/PH/DiseasesConditions/ChronicDisease/MedicalMarijuanaProgram/Pages/legal.aspx"
+ },
+ {
+  "id": "e145",
+  "state": "CA",
+  "date": "2027-01-04",
+  "event": "Gov.-elect Xavier Becerra inaugurated",
+  "type": "Executive",
+  "url": "https://2026governortracker.bhfs.com/"
+ },
+ {
+  "id": "e146",
+  "state": "CA",
+  "date": "2027-01-04",
+  "event": "Legislature reconvenes after the interim; last day for bill introduction is Feb. 12",
+  "type": "Legislature",
+  "url": "https://www.assembly.ca.gov/"
+ },
+ {
+  "id": "e147",
+  "state": "WY",
+  "date": "2027-01-04",
+  "event": "Gov.-elect Eric Barlow inaugurated",
+  "type": "Executive",
+  "url": "https://2026governortracker.bhfs.com/"
+ },
+ {
+  "id": "e148",
+  "state": "MT",
+  "date": "2027-01-04",
+  "event": "70th Montana Legislature convenes (90-day session)",
+  "type": "Legislature",
+  "url": "https://revenue.mt.gov/news/recent-news/cannabis-dec-2026-newsletter"
+ },
+ {
+  "id": "e149",
+  "state": "NM",
+  "date": "2027-01-04",
+  "event": "Prefiling of legislation opens for the 2027 session (runs through Jan. 15)",
+  "type": "Legislature",
+  "url": "https://www.nmlegis.gov/"
+ },
+ {
+  "id": "e150",
+  "state": "WA",
+  "date": "2027-01-06",
+  "event": "Liquor and Cannabis Board meeting, 10 a.m.",
+  "type": "Board meeting",
+  "url": "https://lcb.wa.gov/boardmeetings/board_meetings"
+ },
+ {
+  "id": "e151",
+  "state": "AZ",
+  "date": "2027-01-11",
+  "event": "Legislature convenes (58th Legislature, 1st Regular Session)",
+  "type": "Legislature",
+  "url": "https://www.multistate.us/resources/2027-legislative-session-dates"
+ },
+ {
+  "id": "e152",
+  "state": "ID",
+  "date": "2027-01-11",
+  "event": "Legislature convenes 2027 session",
+  "type": "Legislature",
+  "url": "https://www.multistate.us/resources/2027-legislative-session-dates"
+ },
+ {
+  "id": "e153",
+  "state": "OR",
+  "date": "2027-01-11",
+  "event": "Legislature convenes 2027 long session (projected adjournment June 19)",
+  "type": "Legislature",
+  "url": "https://www.multistate.us/resources/2027-legislative-session-dates"
+ },
+ {
+  "id": "e154",
+  "state": "WA",
+  "date": "2027-01-11",
+  "event": "Legislature convenes 2027 regular session (105 days)",
+  "type": "Legislature",
+  "url": "https://leg.wa.gov/"
+ },
+ {
+  "id": "e155",
+  "state": "CO",
+  "date": "2027-01-12",
+  "event": "Gov.-elect Phil Weiser inaugurated",
+  "type": "Executive",
+  "url": "https://2026governortracker.bhfs.com/"
+ },
+ {
+  "id": "e156",
+  "state": "WY",
+  "date": "2027-01-12",
+  "event": "Legislature convenes 2027 general session",
+  "type": "Legislature",
+  "url": "https://www.multistate.us/resources/2027-legislative-session-dates"
+ },
+ {
+  "id": "e157",
+  "state": "AK",
+  "date": "2027-01-19",
+  "event": "35th Alaska Legislature convenes",
+  "type": "Legislature",
+  "url": "https://akleg.gov/"
+ },
+ {
+  "id": "e158",
+  "state": "NM",
+  "date": "2027-01-19",
+  "event": "60-day legislative session opens at noon (bill introduction deadline Feb. 18; session ends March 20)",
+  "type": "Legislature",
+  "url": "https://www.nmlegis.gov/"
+ },
+ {
+  "id": "e159",
+  "state": "UT",
+  "date": "2027-01-19",
+  "event": "2027 General Session opens (runs to March 5)",
+  "type": "Legislature",
+  "url": "https://le.utah.gov/"
+ },
+ {
+  "id": "e160",
+  "state": "HI",
+  "date": "2027-01-20",
+  "event": "Legislature convenes 2027 session",
+  "type": "Legislature",
+  "url": "https://www.multistate.us/resources/2027-legislative-session-dates"
+ },
+ {
+  "id": "e161",
+  "state": "CA",
+  "date": "2027-02-12",
+  "event": "Last day for bills to be introduced in the Legislature",
+  "type": "Deadline",
+  "url": "https://www.assembly.ca.gov/"
+ },
+ {
+  "id": "e162",
+  "state": "NJ",
+  "date": "2026-12-11",
+  "event": "Current deadline for carrying intoxicating hemp beverages under laws signed Nov. 12 that track the federal timeline (it moves if Congress delays again); qualifying non-intoxicating CBD products with less than 0.4 mg total THC per container that meet testing, packaging and labeling rules are exempt",
+  "type": "Deadline",
+  "url": "https://content.govdelivery.com/accounts/NJCANNABIS/bulletins/431f301"
+ },
+ {
+  "id": "e163",
+  "state": "OH",
+  "date": "2027-01-04",
+  "event": "2027 General Assembly session convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e164",
+  "state": "IL",
+  "date": "2027-01-13",
+  "event": "2027 General Assembly session convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e165",
+  "state": "KS",
+  "date": "2027-01-11",
+  "event": "2027 legislative session convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e166",
+  "state": "MI",
+  "date": "2027-01-13",
+  "event": "2027 legislative session convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e167",
+  "state": "MO",
+  "date": "2027-01-06",
+  "event": "2027 legislative session convenes",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
  }
 ]
