@@ -1318,5 +1318,21 @@
   "event": "U.S. Supreme Court conference: justices are scheduled to consider a petition in Chapman v. United States (No. 26-6002) asking whether the smell of cannabis alone gives police probable cause to search a car",
   "type": "Hearing",
   "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-6002.html"
+ },
+ {
+  "id": "e169",
+  "state": "AK",
+  "date": "2027-01-05",
+  "event": "Marijuana Control Board Laboratory Testing Working Group meeting, 10 a.m. to noon (Zoom)",
+  "type": "Board meeting",
+  "url": "https://aws.state.ak.us/OnlinePublicNotices/Notices/View.aspx?id=226002"
+ },
+ {
+  "id": "e170",
+  "state": "US",
+  "date": "2026-12-16",
+  "event": "Opponents are set to file their reply brief in the D.C. Circuit appeal over the Medicare hemp incentive program (as reported)",
+  "type": "Deadline",
+  "url": "https://www.marijuanamoment.net/federal-health-officials-defend-trumps-hemp-cbd-medicare-coverage-plan-in-new-court-brief/"
  }
 ]
