@@ -1912,5 +1912,71 @@
   "states": "US,CA,CO,IN,KS,KY,MT,NC,OH,OR,SC,TN,VA,WA",
   "playerIds": "",
   "summary": "Farmers from 13 states asked leaders of the House and Senate Appropriations and Agriculture committees to stop the ban on most hemp-THC products scheduled for Dec. 11. They back the Sheehy-Klobuchar Hemp Guardrails Act or a one- or two-year extension."
+ },
+ {
+  "id": "n188",
+  "state": "US",
+  "date": "2026-12-02",
+  "headline": "Fourth Circuit vacates DEA rule that gave the cannabinoid HHC its own Schedule I listing",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/the-synthetic-cannabis-compound-hhc-is-federally-legal-hemp-federal-court-rules-overturning-dea-stance/",
+  "states": "US",
+  "playerIds": "",
+  "summary": "The Fourth Circuit voided a DEA rule listing HHC separately in Schedule I, holding HHC products with at most 0.3% delta-9 THC are hemp under the 2018 Farm Bill. A narrower federal hemp definition is scheduled for Dec. 11."
+ },
+ {
+  "id": "n189",
+  "state": "PA",
+  "date": "2026-12-02",
+  "headline": "Pennsylvania lawmakers seek cosponsors for 2027 marijuana bills, including legalization through state stores",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/bipartisan-pennsylvania-lawmakers-announce-new-marijuana-bills-for-2027/",
+  "states": "PA",
+  "playerIds": "",
+  "summary": "Pennsylvania lawmakers from both parties seek cosponsors for 2027 bills, not yet filed: legalization with state-run store sales, a fine-only penalty for small possession, a new Cannabis Control Board, and medical marijuana for terminally ill patients in healthcare facilities."
+ },
+ {
+  "id": "n190",
+  "state": "CO",
+  "date": "2026-12-02",
+  "headline": "Colorado agencies say the scheduled federal hemp-THC ban does not change state hemp rules",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/federal-hemp-thc-product-ban-wont-change-whats-legal-in-colorado-state-officials-says/",
+  "states": "CO,US",
+  "playerIds": "",
+  "summary": "In a Dec. 1 informational joint memo, Colorado's revenue and public health departments said federal hemp changes scheduled for Dec. 11 do not change state hemp definitions or rules, though some Colorado-legal products may not meet the amended federal definitions."
+ },
+ {
+  "id": "n191",
+  "state": "NC",
+  "date": "2026-12-02",
+  "headline": "Gov. Stein says an ABC-style controlled cannabis marketplace has appeal",
+  "source": "Marijuana Moment (from NC Newsline)",
+  "url": "https://www.marijuanamoment.net/north-carolina-governor-supports-legalizing-marijuana-sales-through-government-run-stores/",
+  "states": "NC",
+  "playerIds": "",
+  "summary": "North Carolina Gov. Josh Stein said a controlled cannabis marketplace like the state's Alcoholic Beverage Control (ABC) system has appeal. The state's cannabis advisory council meets Dec. 15 to vote on recommendations; lawmakers decide next year whether to pursue legalization."
+ },
+ {
+  "id": "n192",
+  "state": "IN",
+  "date": "2026-12-01",
+  "headline": "Sen. Bohacek plans a medical marijuana bill using compounding pharmacies; says Gov. Braun is neutral",
+  "source": "WVPE",
+  "url": "https://www.wvpe.org/wvpe-news/2026-12-01/indiana-gop-senator-bohacek-to-introduce-medicinal-weed-bill",
+  "states": "IN",
+  "playerIds": "",
+  "summary": "Indiana Sen. Mike Bohacek (R) plans to file a medical marijuana bill in the session starting next month. Compounding pharmacies would fill prescriptions; regular pharmacies could choose to sell it. He says Gov. Mike Braun told him he is neutral."
+ },
+ {
+  "id": "n193",
+  "state": "MA",
+  "date": "2026-12-02",
+  "headline": "Massachusetts 'Green Wednesday' adult-use cannabis sales set a record",
+  "source": "Massachusetts Cannabis Control Commission",
+  "url": "https://masscannabiscontrol.com/2026/12/green-wednesday-adult-use-cannabis-sales-set-new-record-in-2026/",
+  "states": "MA",
+  "playerIds": "",
+  "summary": "Massachusetts adult-use cannabis gross sales reached $8.06 million on Nov. 25, the day before Thanksgiving, beating the Green Wednesday record of $7.90 million set in 2024, the Cannabis Control Commission said, citing Metrc tracking data."
  }
 ]
