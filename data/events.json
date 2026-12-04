@@ -1342,5 +1342,29 @@
   "event": "Cannabis Control Commission scheduled to vote on a draft package of reforms that would, among other changes, add a standalone medical marijuana dispensary license, update testing rules and let retailers advertise in their stores and on their websites",
   "type": "Regulatory",
   "url": "https://masscannabiscontrol.com/2026/12/green-wednesday-adult-use-cannabis-sales-set-new-record-in-2026/"
+ },
+ {
+  "id": "e172",
+  "state": "IL",
+  "date": "2026-12-07",
+  "event": "Illinois Department of Public Health Medical Cannabis Advisory Board meeting, 9-10:30 a.m. CST (Webex)",
+  "type": "Board meeting",
+  "url": "https://dph.illinois.gov/events/2026/december/2026-12-07-medical-cannabis-advisory-board.html"
+ },
+ {
+  "id": "e173",
+  "state": "MN",
+  "date": "2026-12-08",
+  "event": "Office of Cannabis Management virtual information session for social equity verified individuals, 5:30-6:30 p.m. (registration requested; not a licensing Q&A)",
+  "type": "Regulatory",
+  "url": "https://content.govdelivery.com/accounts/MNOCM/bulletins/433fdca"
+ },
+ {
+  "id": "e174",
+  "state": "UT",
+  "date": "2026-12-15",
+  "event": "Applications from nonprofits to administer the Department of Agriculture and Food's medical cannabis patient voucher grants close (open until Dec. 15)",
+  "type": "Deadline",
+  "url": "https://ag.utah.gov/news/udaf-seeks-nonprofit-partners-to-distribute-funding-assistance-to-medical-cannabis-patients/"
  }
 ]

@@ -2,7 +2,7 @@
   "title": "National Cannabis Outlook Tracker",
   "titleSuffix": "Tenax Strategies",
   "lang": "en",
-  "published": "2026-12-03T12:24:41Z",
+  "published": "2026-12-04T12:23:10Z",
   "datasets": {
     "basemap": {
       "file": "basemap.json",
@@ -20,10 +20,10 @@
     },
     "events": {
       "file": "events.json",
-      "bytes": 46565,
-      "rows": 168,
-      "sha256": "9b183ea4843c7fb2774438e835c4e7acaffe77d3b1da663a9bdd66169cf59ce9",
-      "changed": "2026-12-03T12:24:41Z"
+      "bytes": 47595,
+      "rows": 171,
+      "sha256": "b0744a43465080d4cff5f59744c7cecb229093384d47ec6e44a905d8244969ef",
+      "changed": "2026-12-04T12:23:10Z"
     },
     "munigeo": {
       "file": "munigeo.json",
@@ -41,10 +41,10 @@
     },
     "news": {
       "file": "news.json",
-      "bytes": 97318,
-      "rows": 180,
-      "sha256": "4a841dea181bc330d0157586e06d0511f1c304e907ef9b758f1d7e81ae0c3068",
-      "changed": "2026-12-03T12:24:41Z"
+      "bytes": 101842,
+      "rows": 187,
+      "sha256": "4a9c0759ff9ffa54bfc9a06cb147857473c112bbfb8ef79d419d7cb62b98a34d",
+      "changed": "2026-12-04T12:23:10Z"
     },
     "odds": {
       "file": "odds.json",
