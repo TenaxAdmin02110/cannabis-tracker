@@ -1366,5 +1366,29 @@
   "event": "Applications from nonprofits to administer the Department of Agriculture and Food's medical cannabis patient voucher grants close (open until Dec. 15)",
   "type": "Deadline",
   "url": "https://ag.utah.gov/news/udaf-seeks-nonprofit-partners-to-distribute-funding-assistance-to-medical-cannabis-patients/"
+ },
+ {
+  "id": "e175",
+  "state": "US",
+  "date": "2026-12-09",
+  "event": "Senate Select Committee on Intelligence open hearing, \"How China-linked Transnational Criminal Organizations Threaten the American People,\" 3 p.m., Hart 216",
+  "type": "Congress",
+  "url": "https://www.intelligence.senate.gov/2026/12/03/open-hearing-how-china-linked-transnational-criminal-organizations-threaten-the-american-people/"
+ },
+ {
+  "id": "e176",
+  "state": "OR",
+  "date": "2026-12-15",
+  "event": "Oregon Liquor and Cannabis Commission remote public hearing on proposed changes to its hemp and marijuana rules, 9-10 a.m.",
+  "type": "Regulatory",
+  "url": "https://www.oregon.gov/olcc/Docs/rules/2026-MJ-Proposed-Rulemaking.pdf"
+ },
+ {
+  "id": "e177",
+  "state": "OR",
+  "date": "2026-12-31",
+  "event": "Comments due (by noon) on the Oregon Liquor and Cannabis Commission's proposed changes to its hemp and marijuana rules",
+  "type": "Deadline",
+  "url": "https://www.oregon.gov/olcc/Docs/rules/2026-MJ-Proposed-Rulemaking.pdf"
  }
 ]
