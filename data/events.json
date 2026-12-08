@@ -1518,5 +1518,13 @@
   "event": "Liquor and Cannabis Board meeting, 10 a.m.",
   "type": "Board meeting",
   "url": "https://lcb.wa.gov/boardmeetings/board_meetings"
+ },
+ {
+  "id": "e194",
+  "state": "AK",
+  "date": "2027-01-27",
+  "event": "Marijuana Control Board regular meeting, Jan. 27–28, Juneau",
+  "type": "Board meeting",
+  "url": "https://thealaskastory.com/alaska-proposal-could-open-the-door-to-24-hour-marijuana-sales/"
  }
 ]
