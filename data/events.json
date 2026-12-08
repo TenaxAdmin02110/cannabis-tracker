@@ -155,9 +155,9 @@
   "id": "e20",
   "state": "IN",
   "date": "2027-01",
-  "event": "Sen. Bohacek to file medical legalization bill",
+  "event": "2027 session: Sen. Mike Bohacek's filed medical marijuana bill (doctors prescribe; patients fill at licensed pharmacies) must clear committee",
   "type": "Legislature",
-  "url": "https://mirrorindy.org/?p=82406"
+  "url": "https://wibc.com/903723/indiana-lawmakers-to-revisit-medical-marijuana-in-january/"
  },
  {
   "id": "e21",
@@ -290,10 +290,10 @@
  {
   "id": "e37",
   "state": "NC",
-  "date": "2026-12",
-  "event": "Governor's Advisory Council on Cannabis final report due",
+  "date": "2026-12-31",
+  "event": "Governor's Advisory Council on Cannabis final report due (by Dec. 31)",
   "type": "Executive",
-  "url": "https://www.marijuanamoment.net/new-medical-cannabis-delivery-plan-involves-usps-newsletter-november-18-2026/"
+  "url": "https://www.marijuanamoment.net/north-carolina-governor-says-plan-for-state-run-marijuana-dispensaries-is-best-way-to-protect-health-and-safety/"
  },
  {
   "id": "e38",
@@ -331,9 +331,9 @@
   "id": "e42",
   "state": "MA",
   "date": "2026-12-10",
-  "event": "Cannabis Control Commission meeting; staff directed to bring draft hemp-product regulations (start of a rulemaking)",
+  "event": "Cannabis Control Commission meeting, 10 a.m., hybrid (Microsoft Teams and Worcester Union Station); agenda lists votes on an addendum to its hemp-market study, draft Chapter 65 fall regulation redlines and a standards-laboratory licensing freeze",
   "type": "Board meeting",
-  "url": "https://www.bostonglobe.com/2026/11/18/business/cannabis-control-commission-intoxicating-hemp-nonintoxicating-products/"
+  "url": "https://masscannabiscontrol.com/document/notice-of-public-meeting-december-10-2026/"
  },
  {
   "id": "e43",
@@ -475,7 +475,7 @@
   "id": "e60",
   "state": "AL",
   "date": "2026-12-10",
-  "event": "Alabama Medical Cannabis Commission meeting, 1 p.m., State House, Montgomery",
+  "event": "Alabama Medical Cannabis Commission meeting, 1 p.m., RSA Dexter Avenue Building, 445 Dexter Avenue, Montgomery; the draft agenda includes a disqualification petition filed by Alabama Always, LLC",
   "type": "Board meeting",
   "url": "https://amcc.alabama.gov/meetings/"
  },
@@ -498,8 +498,8 @@
  {
   "id": "e63",
   "state": "AR",
-  "date": "2027-01-07",
-  "event": "Medical Marijuana Commission meeting, 2 p.m.",
+  "date": "2027-01-21",
+  "event": "Medical Marijuana Commission meeting, 2 p.m., 1509 W. 7th Street, Little Rock",
   "type": "Board meeting",
   "url": "https://www.dfa.arkansas.gov/event/mmc-meeting-january-07-2027/"
  },
@@ -818,8 +818,8 @@
  {
   "id": "e105",
   "state": "CO",
-  "date": "2026-12-09",
-  "event": "Colorado Department of Agriculture Hemp Advisory Committee meeting, 1–3 p.m. (virtual; agenda to be posted a few days before)",
+  "date": "Pending",
+  "event": "Colorado Department of Agriculture Hemp Advisory Committee meeting; the Dec. 9, 2026 meeting is no longer listed and the next date is \"TBD 2027\"",
   "type": "Board meeting",
   "url": "https://ag.colorado.gov/events/hemp-advisory-committee-meeting-december-2026"
  },
@@ -1315,9 +1315,9 @@
   "id": "e168",
   "state": "US",
   "date": "2026-12-04",
-  "event": "U.S. Supreme Court conference: justices are scheduled to consider a petition in Chapman v. United States (No. 26-6002) asking whether the smell of cannabis alone gives police probable cause to search a car",
+  "event": "U.S. Supreme Court conference on the petition in Chapman v. United States (No. 26-6002), asking whether the smell of cannabis alone gives police probable cause to search a car; the Court denied the petition Dec. 7",
   "type": "Hearing",
-  "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-6002.html"
+  "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-6002.html"
  },
  {
   "id": "e169",
@@ -1390,5 +1390,133 @@
   "event": "Comments due (by noon) on the Oregon Liquor and Cannabis Commission's proposed changes to its hemp and marijuana rules",
   "type": "Deadline",
   "url": "https://www.oregon.gov/olcc/Docs/rules/2026-MJ-Proposed-Rulemaking.pdf"
+ },
+ {
+  "id": "e178",
+  "state": "US",
+  "date": "2027-02-01",
+  "event": "Deadline for registered bulk manufacturers of the same substances, and applicants, to comment on, object to or request a hearing on Groff NA Hemplex LLC (York, Pa.) DEA application to bulk-manufacture marijuana, marijuana extract and THC for research",
+  "type": "Deadline",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/html/2026-24424.htm"
+ },
+ {
+  "id": "e179",
+  "state": "US",
+  "date": "2027-02-05",
+  "event": "Comments due on ATF's revised applicant Drug Activity Questionnaire (marijuana THC threshold raised from 0.03% to 0.3%)",
+  "type": "Deadline",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24750.htm"
+ },
+ {
+  "id": "e180",
+  "state": "AL",
+  "date": "2027-01-18",
+  "event": "Gov.-elect Tommy Tuberville inaugurated, 11:30 a.m., Dexter Avenue steps of the State Capitol, Montgomery",
+  "type": "Executive",
+  "url": "https://2026governortracker.bhfs.com/"
+ },
+ {
+  "id": "e181",
+  "state": "AR",
+  "date": "2027-03-04",
+  "event": "Medical Marijuana Commission meeting, 2 p.m.",
+  "type": "Board meeting",
+  "url": "https://www.dfa.arkansas.gov/event/mmc-meeting-march-04-2027/"
+ },
+ {
+  "id": "e182",
+  "state": "CT",
+  "date": "2026-12-18",
+  "event": "Revised cannabis testing policies and procedures (Secs. 21a-421j-29 and 30) take effect, including optional cGMP testing program",
+  "type": "Effective date",
+  "url": "https://portal.ct.gov/cannabis/-/media/cannabis/notices/2026/1222026-lab-testing-pnps-notice.pdf"
+ },
+ {
+  "id": "e183",
+  "state": "IN",
+  "date": "2027-01-12",
+  "event": "Indiana General Assembly 2027 session convenes (scheduled to adjourn April 29)",
+  "type": "Legislature",
+  "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
+ },
+ {
+  "id": "e184",
+  "state": "ME",
+  "date": "2027-01-06",
+  "event": "Gov.-elect Hannah Pingree (D) is inaugurated",
+  "type": "Executive",
+  "url": "https://2026governortracker.bhfs.com/"
+ },
+ {
+  "id": "e185",
+  "state": "MA",
+  "date": "2026-12-18",
+  "event": "Cannabis Control Commission public meeting, 10:30 a.m., remote via Microsoft Teams",
+  "type": "Board meeting",
+  "url": "https://masscannabiscontrol.com/events/cannabis-control-commission-public-meeting-december-18-2026/?occurrence=2026-12-18"
+ },
+ {
+  "id": "e186",
+  "state": "NJ",
+  "date": "2026-12-31",
+  "event": "New Jersey liquor licensees must stop selling leftover intoxicating hemp beverages on Dec. 12 and return or dispose of them by Dec. 31 (ABC Advisory Notice AN 2026-12; the state grace period runs to the federal compliance date of Dec. 11, or a later federal effective date)",
+  "type": "Deadline",
+  "url": "https://www.njoag.gov/wp-content/uploads/2026/11/AN-2026-12.pdf"
+ },
+ {
+  "id": "e187",
+  "state": "ND",
+  "date": "2026-12-11",
+  "event": "North Dakota Department of Agriculture: from Dec. 11, all hemp products sold in the state must meet the new federal limit, unless federal law is changed before then",
+  "type": "Effective date",
+  "url": "https://www.ndda.nd.gov/news/federal-hemp-changes-affect-north-dakota-retailers"
+ },
+ {
+  "id": "e188",
+  "state": "OR",
+  "date": "2027-01-19",
+  "event": "Oregon Health Authority's new cannabis testing rules (OAR 333 Divisions 7 and 64) take effect",
+  "type": "Effective date",
+  "url": "https://www.oregon.gov/oha/PH/DiseasesConditions/ChronicDisease/MedicalMarijuanaProgram/Pages/legal.aspx"
+ },
+ {
+  "id": "e189",
+  "state": "OK",
+  "date": "2027-01-11",
+  "event": "Gov.-elect Mike Mazzei inaugurated, State Capitol",
+  "type": "Executive",
+  "url": "https://2026governortracker.bhfs.com/"
+ },
+ {
+  "id": "e190",
+  "state": "RI",
+  "date": "2027-01-05",
+  "event": "Gov.-elect Helena Foulkes inaugurated",
+  "type": "Executive",
+  "url": "https://2026governortracker.bhfs.com/"
+ },
+ {
+  "id": "e191",
+  "state": "VT",
+  "date": "2026-12-15",
+  "event": "Bill prefiling period opens for the 2027 Vermont legislative session",
+  "type": "Legislature",
+  "url": "https://themarijuanaherald.com/2026/12/2027-state-legislative-sessions-when-all-50-states-convene-and-what-marijuana-and-hemp-bills-have-already-been-filed-or-announced/"
+ },
+ {
+  "id": "e192",
+  "state": "WA",
+  "date": "2027-02-03",
+  "event": "Liquor and Cannabis Board meeting, 10 a.m.",
+  "type": "Board meeting",
+  "url": "https://lcb.wa.gov/boardmeetings/board_meetings"
+ },
+ {
+  "id": "e193",
+  "state": "WA",
+  "date": "2027-03-03",
+  "event": "Liquor and Cannabis Board meeting, 10 a.m.",
+  "type": "Board meeting",
+  "url": "https://lcb.wa.gov/boardmeetings/board_meetings"
  }
 ]

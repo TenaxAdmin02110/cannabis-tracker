@@ -5,7 +5,7 @@
   "move": "DEA finalizes Schedule III for all marijuana (incl. adult-use)",
   "horizon": "End of 2027",
   "probability": 55,
-  "rationale": "Hearing done, final briefs filed; administration backs it, but ALJ, legal challenges and treaty issues add delay. Unchanged Dec. 1: no new development this week."
+  "rationale": "Hearing done, final briefs filed; administration backs it, but ALJ, legal challenges and treaty issues add delay. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o2",
@@ -13,15 +13,15 @@
   "move": "SAFE/SAFER Banking signed into law",
   "horizon": "End of 2027",
   "probability": 35,
-  "rationale": "Democratic majorities, bipartisan sponsors and 16 governors push; Schumer historically held out for broader reform. Unchanged Dec. 1: no new development this week."
+  "rationale": "Democratic majorities, bipartisan sponsors and 16 governors push; Schumer historically held out for broader reform. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o3",
   "state": "US",
   "move": "Congress replaces or further delays the hemp-THC ban before Dec 11",
   "horizon": "Dec 11, 2026",
-  "probability": 30,
-  "rationale": "No deal reported with 10 days left; Senate Republicans, including Sen. Cotton, are resisting a White House funding request to revise the ban."
+  "probability": 20,
+  "rationale": "Leaders were still weighing the funding package Dec. 7; the farm bill deal would not call off the ban and Rep. Mary Miller opposes any delay, though the White House asked that any hemp revisions go into a funding deal and 40+ House members back relief."
  },
  {
   "id": "o4",
@@ -29,7 +29,7 @@
   "move": "Medical-cannabis protections rider kept in FY2027 spending law",
   "horizon": "FY2027 enactment",
   "probability": 90,
-  "rationale": "The Senate Appropriations Committee's posted drafts keep it; it has survived every year since 2014. Unchanged Dec. 1: no new development this week."
+  "rationale": "The Senate Appropriations Committee's posted drafts keep it; it has survived every year since 2014. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o5",
@@ -37,7 +37,7 @@
   "move": "Comprehensive federal legalization (CAOA-style) enacted",
   "horizon": "End of 2028",
   "probability": 7,
-  "rationale": "Needs 60 Senate votes or rule change, plus presidential signature. Unchanged Dec. 1: no new development this week."
+  "rationale": "Needs 60 Senate votes or rule change, plus presidential signature. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o6",
@@ -45,7 +45,7 @@
   "move": "Major change to adult-use law",
   "horizon": "End of 2027",
   "probability": 10,
-  "rationale": "Stable market; no active repeal or overhaul effort found. Unchanged Dec. 1: no new development this week."
+  "rationale": "Stable market; no active repeal or overhaul effort found. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o7",
@@ -53,7 +53,7 @@
   "move": "At least 12 medical dispensaries open",
   "horizon": "End of 2027",
   "probability": 60,
-  "rationale": "Fifth dispensary, Birmingham's first, opened in November; integrated licenses still move through a litigation-prone process."
+  "rationale": "Fifth dispensary, Birmingham's first, opened in November; integrated licenses still move through a litigation-prone process. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o8",
@@ -61,7 +61,7 @@
   "move": "Adult-use legalization",
   "horizon": "End of 2028",
   "probability": 3,
-  "rationale": "No legislative appetite. Unchanged Dec. 1: no new development this week."
+  "rationale": "No legislative appetite. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o9",
@@ -69,7 +69,7 @@
   "move": "Adult-use legalization",
   "horizon": "End of 2028",
   "probability": 8,
-  "rationale": "Previous initiatives failed; Republican trifecta. Unchanged Dec. 1: no new development this week."
+  "rationale": "Previous initiatives failed; Republican trifecta. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o10",
@@ -77,7 +77,7 @@
   "move": "Repeal measure qualifies for a ballot",
   "horizon": "2028",
   "probability": 8,
-  "rationale": "2026 sponsor reversed himself and dropped the effort. Unchanged Dec. 1: no new development this week."
+  "rationale": "2026 sponsor reversed himself and dropped the effort. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o11",
@@ -85,7 +85,7 @@
   "move": "DEA-registrable medical pathway created by state law",
   "horizon": "End of 2027",
   "probability": 35,
-  "rationale": "DCC intends to readopt emergency rules letting combined retailers hold separate medical and adult-use licenses, which a law firm says may help address DEA's objections."
+  "rationale": "Readopted emergency rules letting combined retailers hold separate medical and adult-use licenses took effect Dec. 2; permanent rules are still pending."
  },
  {
   "id": "o12",
@@ -93,7 +93,7 @@
   "move": "Major regulatory rewrite beyond Nov 2026 rules",
   "horizon": "End of 2027",
   "probability": 20,
-  "rationale": "New rules just took effect. Unchanged Dec. 1: no new development this week."
+  "rationale": "New rules just took effect. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o13",
@@ -101,7 +101,7 @@
   "move": "Further cannabis/hemp overhaul in 2027 session",
   "horizon": "End of 2027",
   "probability": 35,
-  "rationale": "2026 already overhauled; a new legislative cannabis working group must report by Jan. 1, 2027, and follow-up fixes are common."
+  "rationale": "2026 already overhauled; a legislative working group reports by Jan. 1, 2027, and regulators issued revised testing rules (effective Dec. 18) and Dec. 4 guidance on hemp drinks."
  },
  {
   "id": "o14",
@@ -109,7 +109,7 @@
   "move": "Congress drops rider blocking DC adult-use sales",
   "horizon": "FY2027 law",
   "probability": 20,
-  "rationale": "Democratic majorities help, but rider removal has failed before. Unchanged Dec. 1: no new development this week."
+  "rationale": "Democratic majorities help, but rider removal has failed before. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o15",
@@ -117,7 +117,7 @@
   "move": "Social-equity licensing reforms enacted",
   "horizon": "End of 2027",
   "probability": 45,
-  "rationale": "Regulators flagged predatory investors; legislature active. Unchanged Dec. 1: no new development this week."
+  "rationale": "Regulators flagged predatory investors; legislature active. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o16",
@@ -125,7 +125,7 @@
   "move": "Adult-use initiative qualifies for the 2028 ballot",
   "horizon": "2028",
   "probability": 40,
-  "rationale": "2026 effort fell short on signatures; industry funding remains. Unchanged Dec. 1: no new development this week."
+  "rationale": "2026 effort fell short on signatures; industry funding remains. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o17",
@@ -133,7 +133,7 @@
   "move": "Legislature legalizes adult-use",
   "horizon": "End of 2028",
   "probability": 3,
-  "rationale": "Governor-elect and legislature opposed. Unchanged Dec. 1: no new development this week."
+  "rationale": "Governor-elect and legislature opposed. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o18",
@@ -141,7 +141,7 @@
   "move": "Adult-use legalization",
   "horizon": "End of 2028",
   "probability": 6,
-  "rationale": "Medical just expanded; Republican legislature despite Democratic governor-elect. Unchanged Dec. 1: no new development this week."
+  "rationale": "Medical just expanded; Republican legislature despite Democratic governor-elect. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o19",
@@ -149,7 +149,7 @@
   "move": "Adult-use law or constitutional amendment passes legislature",
   "horizon": "End of 2027",
   "probability": 25,
-  "rationale": "Bills stalled again in 2026; governor supportive. Unchanged Dec. 1: no new development this week."
+  "rationale": "Bills stalled again in 2026; governor supportive. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o20",
@@ -157,7 +157,7 @@
   "move": "Adult-use legalization signed",
   "horizon": "End of 2027",
   "probability": 12,
-  "rationale": "Governor-elect supports; legislature unlikely to move quickly. Unchanged Dec. 1: no new development this week."
+  "rationale": "Governor-elect supports; legislature unlikely to move quickly. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o21",
@@ -165,7 +165,7 @@
   "move": "Medical cannabis initiative qualifies for ballot",
   "horizon": "2028",
   "probability": 45,
-  "rationale": "HJR 4 defeat keeps the route open; advocates nearly qualified in 2026. Unchanged Dec. 1: no new development this week."
+  "rationale": "HJR 4 defeat keeps the route open; advocates nearly qualified in 2026. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o22",
@@ -173,15 +173,15 @@
   "move": "State hemp-THC restrictions enforced after litigation",
   "horizon": "End of 2027",
   "probability": 55,
-  "rationale": "Federal judge denied a temporary restraining order on Nov 19 (without prejudice); preliminary-injunction request still pending. Unchanged Dec. 1: no new development this week."
+  "rationale": "Federal judge denied a temporary restraining order on Nov. 19 (without prejudice); the preliminary-injunction request is still pending."
  },
  {
   "id": "o23",
   "state": "IN",
   "move": "Medical cannabis law enacted",
   "horizon": "End of 2027",
-  "probability": 22,
-  "rationale": "A second senator, Democrat Fady Qaddoura, is drafting a 2027 medical bill; the Republican legislature remains the hurdle."
+  "probability": 23,
+  "rationale": "Sen. Bohacek has now filed his pharmacy-model medical bill and Gov. Braun leaves the decision to lawmakers; the Republican legislature remains the hurdle."
  },
  {
   "id": "o24",
@@ -189,7 +189,7 @@
   "move": "Medical cannabis law enacted",
   "horizon": "End of 2027",
   "probability": 20,
-  "rationale": "Democratic governor-elect; Republican legislature. Unchanged Dec. 1: no new development this week."
+  "rationale": "Gov.-elect Holscher says a new medical bill may need changes to pass the Republican-controlled Legislature."
  },
  {
   "id": "o25",
@@ -197,7 +197,7 @@
   "move": "Medical program expansion bill enacted",
   "horizon": "End of 2027",
   "probability": 35,
-  "rationale": "Fast enrollment growth; Republican legislature cautious. Unchanged Dec. 1: no new development this week."
+  "rationale": "Fast enrollment growth; Republican legislature cautious. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o26",
@@ -205,7 +205,7 @@
   "move": "Adult-use legalization",
   "horizon": "End of 2028",
   "probability": 5,
-  "rationale": "2026 session moved toward stiffer penalties. Unchanged Dec. 1: no new development this week."
+  "rationale": "2026 session moved toward stiffer penalties. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o27",
@@ -213,7 +213,7 @@
   "move": "Veterans medical-access bill becomes law",
   "horizon": "End of 2026",
   "probability": 50,
-  "rationale": "Senate passed amended House bill in informal session. Unchanged Dec. 1: no new development this week."
+  "rationale": "Senate passed amended House bill in informal session. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o28",
@@ -221,7 +221,7 @@
   "move": "Process for out-of-state first responders' medical-use protections finalized",
   "horizon": "End of 2027",
   "probability": 75,
-  "rationale": "MCA already building the process under the new law. Unchanged Dec. 1: no new development this week."
+  "rationale": "MCA already building the process under the new law. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o29",
@@ -229,7 +229,7 @@
   "move": "Repeal measure qualifies",
   "horizon": "2028",
   "probability": 10,
-  "rationale": "2026 effort failed to gather signatures. Unchanged Dec. 1: no new development this week."
+  "rationale": "2026 effort failed to gather signatures. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o30",
@@ -237,15 +237,15 @@
   "move": "Wholesale tax repealed or cut",
   "horizon": "End of 2027",
   "probability": 20,
-  "rationale": "Tax just took effect; industry lobbying. Unchanged Dec. 1: no new development this week."
+  "rationale": "Tax just took effect; industry lobbying. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o31",
   "state": "MN",
   "move": "Federal hemp fix led by Klobuchar becomes law",
   "horizon": "End of 2027",
-  "probability": 30,
-  "rationale": "She leaves the Senate to become governor in January. Unchanged Dec. 1: no new development this week."
+  "probability": 25,
+  "rationale": "Sen. Britt says Sheehy-Klobuchar \"seems to be the thing that people are rallying around the most\" but is unsure it passes by Dec. 11; Klobuchar leaves the Senate in January."
  },
  {
   "id": "o32",
@@ -253,7 +253,7 @@
   "move": "State hemp-THC restrictions survive legal challenge",
   "horizon": "End of 2027",
   "probability": 70,
-  "rationale": "A federal judge already dismissed one suit. Unchanged Dec. 1: no new development this week."
+  "rationale": "A federal judge already dismissed one suit. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o33",
@@ -261,7 +261,7 @@
   "move": "Major program change",
   "horizon": "End of 2027",
   "probability": 15,
-  "rationale": "Stable program; Republican trifecta. Unchanged Dec. 1: no new development this week."
+  "rationale": "Stable program; Republican trifecta. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o34",
@@ -269,7 +269,7 @@
   "move": "Major change to adult-use law",
   "horizon": "End of 2027",
   "probability": 15,
-  "rationale": "No active effort found. Unchanged Dec. 1: no new development this week."
+  "rationale": "No active effort found. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o35",
@@ -277,7 +277,7 @@
   "move": "Medical cannabis law enacted",
   "horizon": "End of 2027",
   "probability": 25,
-  "rationale": "Dem House leadership supportive; Senate is the hurdle. Unchanged Dec. 1: no new development this week."
+  "rationale": "Gov. Stein says he has not yet discussed cannabis with legislative leaders and awaits his council's report due by Dec. 31."
  },
  {
   "id": "o36",
@@ -285,7 +285,7 @@
   "move": "Marijuana decriminalization enacted",
   "horizon": "End of 2027",
   "probability": 20,
-  "rationale": "Incoming Speaker says it's top of mind. Unchanged Dec. 1: no new development this week."
+  "rationale": "Incoming Speaker says it is top of mind; Gov. Stein has not yet discussed cannabis with leaders of either chamber."
  },
  {
   "id": "o37",
@@ -293,7 +293,7 @@
   "move": "Adult-use legalization",
   "horizon": "End of 2028",
   "probability": 8,
-  "rationale": "Voters said no three times. Unchanged Dec. 1: no new development this week."
+  "rationale": "Voters said no three times. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o38",
@@ -301,7 +301,7 @@
   "move": "First medical cannabis sales to patients",
   "horizon": "End of 2027",
   "probability": 45,
-  "rationale": "Licensed cultivators exist, but no testing timeline and AG review pending. Unchanged Dec. 1: no new development this week."
+  "rationale": "Licensed cultivators exist, but no testing timeline and AG review pending. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o39",
@@ -309,7 +309,7 @@
   "move": "Legislature passes adult-use legalization",
   "horizon": "End of 2027",
   "probability": 60,
-  "rationale": "Several 2027 legalization bill requests filed in the House; Democrats will control both chambers in 2027."
+  "rationale": "Several 2027 legalization bill requests filed in the House; Democrats will control both chambers in 2027. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o40",
@@ -317,7 +317,7 @@
   "move": "Legalization becomes law (signed or veto overridden)",
   "horizon": "End of 2027",
   "probability": 20,
-  "rationale": "Ayotte opposes, and Democrats lack two-thirds in the Senate, so an override needs Republican votes."
+  "rationale": "Ayotte opposes, and Democrats lack two-thirds in the Senate, so an override needs Republican votes. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o41",
@@ -325,7 +325,7 @@
   "move": "Off-duty use restrictions for police/first responders enacted",
   "horizon": "End of 2027",
   "probability": 25,
-  "rationale": "Former lawmaker cites significant legal hurdles. Unchanged Dec. 1: no new development this week."
+  "rationale": "Former lawmaker cites significant legal hurdles. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o42",
@@ -333,7 +333,7 @@
   "move": "Major change to adult-use law",
   "horizon": "End of 2027",
   "probability": 15,
-  "rationale": "Stable market. Unchanged Dec. 1: no new development this week."
+  "rationale": "Stable market. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o43",
@@ -341,7 +341,7 @@
   "move": "Major regulatory change under Gov. Ford",
   "horizon": "End of 2027",
   "probability": 30,
-  "rationale": "An advisory commission subcommittee report weighs a tax overhaul that could inform 2027 bills; Ford takes office Jan. 4."
+  "rationale": "An advisory commission subcommittee report weighs a tax overhaul that could inform 2027 bills; Ford takes office Jan. 4. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o44",
@@ -349,7 +349,7 @@
   "move": "Major change to adult-use law",
   "horizon": "End of 2027",
   "probability": 30,
-  "rationale": "Ongoing illicit-market enforcement legislation. Unchanged Dec. 1: no new development this week."
+  "rationale": "Ongoing illicit-market enforcement legislation. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o45",
@@ -357,7 +357,7 @@
   "move": "Legislature restores provisions of voter-approved Issue 2",
   "horizon": "End of 2028",
   "probability": 10,
-  "rationale": "SB 56 supporters still control the legislature; new governor can't act alone. Unchanged Dec. 1: no new development this week."
+  "rationale": "SB 56 supporters still control the legislature; new governor can't act alone. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o46",
@@ -365,7 +365,7 @@
   "move": "Adult-use initiative qualifies for 2028 ballot",
   "horizon": "2028",
   "probability": 30,
-  "rationale": "Court struck down petition limits; prior effort withdrawn. Unchanged Dec. 1: no new development this week."
+  "rationale": "Court struck down petition limits; prior effort withdrawn. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o47",
@@ -373,7 +373,7 @@
   "move": "Medical-repeal question placed on ballot",
   "horizon": "End of 2028",
   "probability": 8,
-  "rationale": "Legislative leaders rejected Stitt's call; Stitt leaves office. Unchanged Dec. 1: no new development this week."
+  "rationale": "Legislative leaders rejected Stitt's call; Stitt leaves office. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o48",
@@ -381,15 +381,15 @@
   "move": "Major change to adult-use law",
   "horizon": "End of 2027",
   "probability": 15,
-  "rationale": "Stable market. Unchanged Dec. 1: no new development this week."
+  "rationale": "Stable market. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o49",
   "state": "PA",
   "move": "Adult-use legalization signed",
   "horizon": "End of 2027",
-  "probability": 55,
-  "rationale": "Democratic trifecta and governor support; Senate leader calls it lower priority. Unchanged Dec. 1: no new development this week."
+  "probability": 58,
+  "rationale": "Senate Democrats created an Alcohol, Cannabis and Tobacco Committee chaired by Sen. Flynn, who plans a 2027 legalization bill; the incoming Senate leader still calls it a lower priority."
  },
  {
   "id": "o50",
@@ -397,7 +397,7 @@
   "move": "Proposed operating-rule changes adopted",
   "horizon": "End of 2027",
   "probability": 70,
-  "rationale": "Changes already filed. Unchanged Dec. 1: no new development this week."
+  "rationale": "Changes already filed. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o51",
@@ -405,7 +405,7 @@
   "move": "Medical cannabis law enacted",
   "horizon": "End of 2027",
   "probability": 15,
-  "rationale": "Died again in 2026; House leadership opposed. Unchanged Dec. 1: no new development this week."
+  "rationale": "Died again in 2026; House leadership opposed. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o52",
@@ -413,7 +413,7 @@
   "move": "Legislature repeals or guts medical program",
   "horizon": "End of 2027",
   "probability": 10,
-  "rationale": "Lawmakers rejected repeal bills in 2026. Unchanged Dec. 1: no new development this week."
+  "rationale": "Lawmakers rejected repeal bills in 2026. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o53",
@@ -421,7 +421,7 @@
   "move": "Medical cannabis law enacted",
   "horizon": "End of 2027",
   "probability": 5,
-  "rationale": "Commission meets Dec. 11 but is advisory; legislature opposed, though Sen. Campbell will refile legalization."
+  "rationale": "Commission meets Dec. 11 but is advisory; legislature opposed, though Sen. Campbell will refile legalization. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o54",
@@ -429,7 +429,7 @@
   "move": "Hemp-THC regulatory framework (not a ban) enacted",
   "horizon": "End of 2027",
   "probability": 60,
-  "rationale": "Governor, Lt. Gov. and AG-elects favor regulation; depends on federal hemp outcome. Unchanged Dec. 1: no new development this week."
+  "rationale": "Governor, Lt. Gov. and AG-elects favor regulation; depends on federal hemp outcome. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o55",
@@ -437,7 +437,7 @@
   "move": "Adult-use legalization enacted",
   "horizon": "End of 2027",
   "probability": 8,
-  "rationale": "Supportive executive, but legislature unlikely to pass full legalization in one session. Unchanged Dec. 1: no new development this week."
+  "rationale": "San Antonio's council voted Dec. 3 to lobby for legalization, but the legislature is unlikely to pass full legalization in one session."
  },
  {
   "id": "o56",
@@ -445,15 +445,15 @@
   "move": "Program transition to UDAF completed on time",
   "horizon": "Jan 1, 2027",
   "probability": 85,
-  "rationale": "Agriculture Department's proposed rules are out for comment through Dec. 15 and may take effect Dec. 22."
+  "rationale": "Agriculture Department's proposed rules are out for comment through Dec. 15 and may take effect Dec. 22. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o57",
   "state": "VA",
   "move": "Retail sales start on schedule",
   "horizon": "July 1, 2027",
-  "probability": 70,
-  "rationale": "Authority's board is scheduled to vote on regulations in December, with rules effective in January."
+  "probability": 75,
+  "rationale": "Sen. Aird says the July 1, 2027 start stays, with licenses issued on a rolling basis; the board meets Dec. 16."
  },
  {
   "id": "o58",
@@ -461,7 +461,7 @@
   "move": "Major change to adult-use law",
   "horizon": "End of 2027",
   "probability": 15,
-  "rationale": "Stable market. Unchanged Dec. 1: no new development this week."
+  "rationale": "Stable market. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o59",
@@ -469,7 +469,7 @@
   "move": "Proposed financial-interest/co-op rules adopted",
   "horizon": "End of 2027",
   "probability": 75,
-  "rationale": "Public hearings set for Dec. 10 and Dec. 17."
+  "rationale": "Public hearings remain set for Dec. 10 and Dec. 17."
  },
  {
   "id": "o60",
@@ -477,7 +477,7 @@
   "move": "Medical cannabis law enacted",
   "horizon": "End of 2027",
   "probability": 75,
-  "rationale": "Democratic trifecta; GOP senators open to discussion. Unchanged Dec. 1: no new development this week."
+  "rationale": "Democratic trifecta; GOP senators open to discussion. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o61",
@@ -485,7 +485,7 @@
   "move": "Adult-use legalization signed",
   "horizon": "End of 2027",
   "probability": 55,
-  "rationale": "Leaders want to legalize in 2027; Senate Democrats are weighing a broad bill against a hemp-only bill first."
+  "rationale": "Leaders want to legalize in 2027; Senate Democrats are weighing a broad bill against a hemp-only bill first. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o62",
@@ -493,7 +493,7 @@
   "move": "Adult-use legalization",
   "horizon": "End of 2028",
   "probability": 5,
-  "rationale": "Republican trifecta. Unchanged Dec. 1: no new development this week."
+  "rationale": "Republican trifecta. Unchanged Dec. 8: no new development this week."
  },
  {
   "id": "o63",
@@ -501,6 +501,6 @@
   "move": "Medical cannabis law enacted",
   "horizon": "End of 2028",
   "probability": 5,
-  "rationale": "No momentum found. Unchanged Dec. 1: no new development this week."
+  "rationale": "No momentum found. Unchanged Dec. 8: no new development this week."
  }
 ]

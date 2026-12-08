@@ -2,7 +2,7 @@
   "title": "National Cannabis Outlook Tracker",
   "titleSuffix": "Tenax Strategies",
   "lang": "en",
-  "published": "2026-12-07T12:31:00Z",
+  "published": "2026-12-08T08:28:14Z",
   "datasets": {
     "basemap": {
       "file": "basemap.json",
@@ -20,10 +20,10 @@
     },
     "events": {
       "file": "events.json",
-      "bytes": 48617,
-      "rows": 174,
-      "sha256": "abe7b4a24f2989f14667a6a681e4299f6a10602d7b4680c5df18250f54cc1b9a",
-      "changed": "2026-12-07T12:31:00Z"
+      "bytes": 53672,
+      "rows": 190,
+      "sha256": "311e9ba28d446dc036110f4dd55e111ad3d10113f5ec694fed654f572407342d",
+      "changed": "2026-12-08T08:28:14Z"
     },
     "munigeo": {
       "file": "munigeo.json",
@@ -41,31 +41,31 @@
     },
     "news": {
       "file": "news.json",
-      "bytes": 104521,
-      "rows": 191,
-      "sha256": "cc8536d574cf63e7b871c9414d00fc89a2c16481087313c03823ea8e77d02ee2",
-      "changed": "2026-12-07T12:31:00Z"
+      "bytes": 124380,
+      "rows": 224,
+      "sha256": "5e71644f531ee23f104178d3b705b937686fddb872dffeafc9ca612f07d437af",
+      "changed": "2026-12-08T08:28:14Z"
     },
     "odds": {
       "file": "odds.json",
-      "bytes": 16492,
+      "bytes": 17173,
       "rows": 63,
-      "sha256": "bc2783009d690d37cd9b20c27241de053c71649c44747b714067c2c5443c8ba5",
-      "changed": "2026-12-01T08:41:56Z"
+      "sha256": "265009ec9ca412d6fb56341a743dd707e596381e554ae3d5b54eaccdb6310bcf",
+      "changed": "2026-12-08T08:28:14Z"
     },
     "pathways": {
       "file": "pathways.json",
-      "bytes": 30844,
+      "bytes": 31494,
       "rows": 90,
-      "sha256": "3bf36fddf5c4e32c44c735f8de910b44697b4a49ca913303948368373de031f3",
-      "changed": "2026-12-01T08:41:56Z"
+      "sha256": "eadf3e4e5d9a7c8aea32a4f855d6a6db0c14a8433ae40585d98ecf42a5f8eecb",
+      "changed": "2026-12-08T08:28:14Z"
     },
     "players": {
       "file": "players.json",
-      "bytes": 51464,
+      "bytes": 80717,
       "rows": 206,
-      "sha256": "8b47714e3ff7845cce7ae2e5719362ce49d67817c3e9615ca2fadd6af3dd672f",
-      "changed": "2026-12-01T08:41:56Z"
+      "sha256": "09056389d57d3b8a1c24ed3c1f49a1b301a0eba32bddacf05c131f63a585b1bd",
+      "changed": "2026-12-08T08:28:14Z"
     },
     "senate": {
       "file": "senate.json",
@@ -83,10 +83,10 @@
     },
     "states": {
       "file": "states.json",
-      "bytes": 21034,
+      "bytes": 20995,
       "rows": 51,
-      "sha256": "1d251c665cf40f0e0756be3a993937798e8f964276c7ded1d546bef9b8a83ce2",
-      "changed": "2026-12-01T08:41:56Z"
+      "sha256": "48ccb00389f454b54f2b26cebf927da938ff661f64ff8c4d9dabc22b8ddb9b8a",
+      "changed": "2026-12-08T08:28:14Z"
     }
   }
 }
