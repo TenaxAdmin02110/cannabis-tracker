@@ -2517,5 +2517,60 @@
   "states": "WI",
   "playerIds": "",
   "summary": "Republican state Sen. Patrick Testin backs medical marijuana as a possible alternative for some patients amid the opioid crisis, but not recreational legalization yet. Incoming Assembly Speaker Greta Neubauer said Democrats hope to pass legalization in the coming year."
+ },
+ {
+  "id": "n256",
+  "state": "US",
+  "date": "2026-12-08",
+  "headline": "House funding bill has no provision to delay the Dec. 11 hemp-THC ban; the Senate's bill is not yet released",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/house-funding-bill-would-not-delay-this-weeks-hemp-thc-product-ban-leaving-industrys-fate-to-senate/",
+  "states": "US",
+  "playerIds": "",
+  "summary": "House leaders unveiled a funding bill on Dec. 8 that would fund federal agencies through March, and some parts for the full year. It has no provision to delay or replace the hemp-THC ban scheduled for Dec. 11."
+ },
+ {
+  "id": "n257",
+  "state": "US",
+  "date": "2026-12-08",
+  "headline": "D.C. Circuit lifts its stay, letting DEA's limits on medical cannabis businesses' trading partners take effect",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/federal-court-lifts-block-on-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/",
+  "states": "US,UT,AZ,OK",
+  "playerIds": "",
+  "summary": "On Dec. 8 a federal appeals court lifted its temporary stay and denied companies' requests to pause, pending review, DEA restrictions limiting medical cannabis businesses to trading with registrants or timely applicants. It did not decide the merits."
+ },
+ {
+  "id": "n258",
+  "state": "US",
+  "date": "2026-12-08",
+  "headline": "DEA tells the Ninth Circuit that the Fourth Circuit misread its HHC rule",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/dea-says-federal-court-mistakenly-overturned-its-stance-that-the-synthetic-cannabis-compound-hhc-is-illegal/",
+  "states": "US",
+  "playerIds": "",
+  "summary": "In a letter to the Ninth Circuit, which hears another challenge to DEA's HHC rule, DEA said the Fourth Circuit wrongly found the rule newly made HHC Schedule I. DEA argues the Dec. 11 hemp change will moot that challenge."
+ },
+ {
+  "id": "n259",
+  "state": "US",
+  "date": "2026-12-08",
+  "headline": "DoorDash stops supporting consumable hemp-derived products before the federal hemp definition changes Dec. 11",
+  "source": "DoorDash Merchant Support",
+  "url": "https://help.doordash.com/en-us/merchants/article/hemp-derived-products-doordash",
+  "states": "US",
+  "playerIds": "",
+  "summary": "Effective Dec. 8, DoorDash dropped consumable hemp-derived products, including THC items and full-spectrum CBD, with no exceptions. Hemp-only stores are deactivated; other stores stay live without hemp items. DoorDash may revisit if federal rules change."
+ },
+ {
+  "id": "n260",
+  "state": "OK",
+  "date": "2026-12-07",
+  "headline": "Oklahoma regulators recall a batch of pre-rolls processed by Alora 1112 after a pesticide retest failure",
+  "source": "Oklahoma Medical Marijuana Authority",
+  "url": "https://oklahoma.gov/omma/about/news/2026/recall-issued-for-pre-rolls-processed-by-alora-1112-llc-paaa-n1q3-y3bd.html",
+  "states": "OK",
+  "playerIds": "",
+  "summary": "Oklahoma's medical marijuana authority recalled pre-roll packages from a production batch processed by Alora 1112, L.L.C. They had passed required lab testing but failed a random quality-assurance retest for pesticide levels above allowed limits."
  }
 ]
