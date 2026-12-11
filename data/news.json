@@ -2627,5 +2627,71 @@
   "states": "VA",
   "playerIds": "",
   "summary": "Virginia is recruiting a chief executive officer for its Cannabis Control Authority, which regulates medical cannabis, the adult-use retail market and hemp. The governor appoints the CEO; a recruiting firm takes applications."
+ },
+ {
+  "id": "n268",
+  "state": "US",
+  "date": "2026-12-10",
+  "headline": "Treasury's FinCEN replaces 2014 marijuana banking guidance and pledges no FinCEN action against banks solely for serving DEA-registered medical businesses",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/feds-issue-new-marijuana-banking-guidance-pledging-not-to-penalize-institutions-serving-dea-registered-businesses/",
+  "states": "US",
+  "playerIds": "",
+  "summary": "FinCEN will not take supervisory or civil action for three years against institutions solely for serving DEA-registered medical marijuana businesses, if BSA-compliant. Excluded: adult-use businesses and institutions with a final BSA enforcement action in the past 24 months."
+ },
+ {
+  "id": "n269",
+  "state": "IA",
+  "date": "2026-12-10",
+  "headline": "Iowa Gov.-elect Rob Sand says he will introduce a marijuana legalization bill and thinks the votes are there",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/iowa-legislature-has-enough-support-to-pass-a-marijuana-legalization-bill-new-governor-says/",
+  "states": "IA",
+  "playerIds": "",
+  "summary": "Iowa Gov.-elect Rob Sand (D) told Iowa Public Radio he plans to propose a bill to legalize marijuana. He thinks the Republican-controlled legislature has the votes but said he might be proven wrong."
+ },
+ {
+  "id": "n270",
+  "state": "US",
+  "date": "2026-12-10",
+  "headline": "Hemp businesses sue in federal court in Texas seeking to bar enforcement of the hemp THC ban against them",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/hemp-businesses-sue-to-block-federal-thc-product-ban-scheduled-to-take-effect-on-friday/",
+  "states": "US,TX",
+  "playerIds": "",
+  "summary": "Hemp farmers, sellers and advocacy groups sued the federal government in Lubbock, Texas, on Dec. 9, asking the court to bar enforcement of the hemp THC ban against them and trade-group members. They argue Congress passed it improperly."
+ },
+ {
+  "id": "n271",
+  "state": "US",
+  "date": "2026-12-09",
+  "headline": "At Senate Intelligence hearing, GOP senators link China-tied criminal groups to the U.S. marijuana market",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/senate-hearing-focuses-on-chinas-role-in-u-s-marijuana-market-with-gop-lawmakers-implying-legalization-helps-bad-actors/",
+  "states": "US,AR,NC",
+  "playerIds": "",
+  "summary": "At a Senate Intelligence Committee hearing, Chairman Tom Cotton (R-AR) and Sen. Ted Budd (R-NC) said China-linked criminal groups dominate the illicit U.S. marijuana market. Some Republicans implied state legalization and federal hemp laws helped such groups."
+ },
+ {
+  "id": "n272",
+  "state": "PA",
+  "date": "2026-12-09",
+  "headline": "Bipartisan Pennsylvania lawmakers circulate memos for separate 2027 House and Senate legalization bills",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/bipartisan-pennsylvania-lawmakers-announce-separate-marijuana-legalization-plans-for-2027/",
+  "states": "PA",
+  "playerIds": "",
+  "summary": "In co-sponsorship memos, Reps. Emily Kinkead (D) and Abby Major (R) and Sen. Dan Laughlin (R) said they will bring back their adult-use legalization bills (HB 20 and SB 120 last session). Neither had been introduced as of the memos."
+ },
+ {
+  "id": "n273",
+  "state": "LA",
+  "date": "2026-12-09",
+  "headline": "Louisiana ATC tells hemp permit holders that products over the new federal THC limit cannot be sold under ATC permits from Dec. 11",
+  "source": "Louisiana Office of Alcohol and Tobacco Control",
+  "url": "https://atc.louisiana.gov/news-events/newsfeed-archive/2026-005-atc-public-advisory-federal-change-to-the-definition-of-hemp-effective-december-11-2026/",
+  "states": "LA,US",
+  "playerIds": "",
+  "summary": "Louisiana's ATC said from Dec. 11, products over the federal limit of 0.4 mg total THC per container cannot be sold under an ATC permit, even if state-approved. Most THC products on the state list are expected to be affected."
  }
 ]
