@@ -2693,5 +2693,159 @@
   "states": "LA,US",
   "playerIds": "",
   "summary": "Louisiana's ATC said from Dec. 11, products over the federal limit of 0.4 mg total THC per container cannot be sold under an ATC permit, even if state-approved. Most THC products on the state list are expected to be affected."
+ },
+ {
+  "id": "n275",
+  "state": "US",
+  "date": "2026-12-11",
+  "headline": "Federal hemp THC ban takes effect; a federal judge in Texas denies the industry's request for a temporary restraining order",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
+  "states": "US,TX",
+  "playerIds": "",
+  "summary": "The federal ban on most hemp THC products took effect Dec. 11 after Congress did not act. A day earlier, Judge James Wesley Hendrix denied hemp businesses a temporary restraining order; the case continues."
+ },
+ {
+  "id": "n276",
+  "state": "US",
+  "date": "2026-12-11",
+  "headline": "House passes Farm Bill with hemp crop testing and licensing changes; it goes to the Senate and does not undo the THC product ban",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/house-passes-farm-bill-that-would-change-rules-for-hemp-crop-testing-and-industry-participation/",
+  "states": "US",
+  "playerIds": "",
+  "summary": "The House voted 376-43 to pass the Farm Bill, sending it to the Senate. It would ease testing for industrial-hemp-only farmers and let hemp plans drop the 10-year drug-felony ban, but would not reverse the THC product ban."
+ },
+ {
+  "id": "n277",
+  "state": "US",
+  "date": "2026-12-11",
+  "headline": "Four medical marijuana companies ask the full D.C. Circuit to rehear their challenge and halt DEA's supply-chain limits",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/medical-marijuana-companies-file-emergency-petition-urging-full-d-c-circuit-to-halt-dea-supply-chain-restrictions/",
+  "states": "US,UT,AZ,OK,PA",
+  "playerIds": "",
+  "summary": "After a panel dissolved its administrative stay, four businesses from Utah, Arizona, Oklahoma and Pennsylvania asked the full D.C. Circuit to rehear the case and restore the stay of DEA's trading limits. DEA and DOJ oppose expediting the case."
+ },
+ {
+  "id": "n278",
+  "state": "KY",
+  "date": "2026-12-11",
+  "headline": "Gov. Beshear's executive order says Kentucky hemp businesses may keep operating under state law for in-state activity",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/kentucky-governor-signs-executive-order-to-keep-hemp-industry-operating-within-state-as-federal-thc-ban-takes-effect/",
+  "states": "KY,US",
+  "playerIds": "",
+  "summary": "Gov. Andy Beshear's order had state agencies tell hemp businesses they may continue lawful in-state activity under Kentucky law. Agencies warned that federal law still applies and that violating it could cost businesses their licenses."
+ },
+ {
+  "id": "n279",
+  "state": "CO",
+  "date": "2026-12-11",
+  "headline": "Colorado will keep enforcing its own hemp laws despite the federal ban, Gov. Polis says",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/colorado-governor-and-willie-nelson-team-up-to-slam-new-federal-hemp-ban/",
+  "states": "CO,US",
+  "playerIds": "",
+  "summary": "Gov. Jared Polis's office said Colorado will keep enforcing its existing hemp laws, while noting some CBD products may no longer qualify as hemp under federal law. Polis and Willie Nelson urged Congress to change the ban."
+ },
+ {
+  "id": "n280",
+  "state": "TX",
+  "date": "2026-12-10",
+  "headline": "Texas health and alcohol regulators say existing state hemp laws remain in effect as the federal ban begins",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/texas-regulators-will-keep-enforcing-state-hemp-laws-as-federal-ban-takes-effect-with-new-lieutenant-governor-reiterating-support-for-thc-industry/",
+  "states": "TX,US",
+  "playerIds": "",
+  "summary": "In a Dec. 10 memo, Texas health and alcohol regulators said they will enforce state hemp laws as they stand unless lawmakers or a court direct otherwise, and that Texas cannot determine how federal law is enforced."
+ },
+ {
+  "id": "n281",
+  "state": "IN",
+  "date": "2026-12-11",
+  "headline": "Indiana Alcohol and Tobacco Commission says it will not enforce the new federal hemp definition; federal enforcement is unaffected",
+  "source": "Indiana Alcohol and Tobacco Commission",
+  "url": "https://www.in.gov/atc/files/Federal%20Hemp%20Ban%20Letter%202026.pdf",
+  "states": "IN,US",
+  "playerIds": "",
+  "summary": "Indiana's Alcohol and Tobacco Commission and excise police said they will not enforce the new federal hemp definition, which is up to federal authorities. Businesses must still follow Indiana law and remain responsible for federal compliance."
+ },
+ {
+  "id": "n282",
+  "state": "NY",
+  "date": "2026-12-10",
+  "headline": "New York's Office of Cannabis Management warns hemp licensees that state compliance won't shield them from federal law",
+  "source": "New York Office of Cannabis Management",
+  "url": "https://content.govdelivery.com/accounts/NYOCM/bulletins/43370e0",
+  "states": "NY,US",
+  "playerIds": "",
+  "summary": "New York regulators said the federal hemp changes do not replace the state's cannabinoid hemp program, but following state law does not protect businesses from federal risk. Bringing federally illegal hemp products across state lines is not permitted."
+ },
+ {
+  "id": "n283",
+  "state": "CT",
+  "date": "2026-12-11",
+  "headline": "Connecticut regulators tell cannabis licensees that DEA registration for medical cannabis adds federal rules on top of state rules",
+  "source": "Connecticut Department of Consumer Protection",
+  "url": "https://portal.ct.gov/cannabis/-/media/cannabis/notices/2026/12112026-fedresched.pdf",
+  "states": "CT,US",
+  "playerIds": "",
+  "summary": "Connecticut regulators said federal rescheduling of state-licensed medical marijuana does not replace the state program, and DEA-registered licensees must follow both. State law still does not allow interstate cannabis commerce."
+ },
+ {
+  "id": "n284",
+  "state": "OH",
+  "date": "2026-12-10",
+  "headline": "Sixth Circuit vacates injunction that had barred Ohio from applying its expanded marijuana definition to some hemp businesses",
+  "source": "U.S. Court of Appeals for the Sixth Circuit",
+  "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0510n-06.pdf",
+  "states": "OH",
+  "playerIds": "",
+  "summary": "In an unpublished opinion, the Sixth Circuit vacated and sent back a preliminary injunction that had barred Ohio from applying its expanded marijuana definition to a group of hemp businesses, finding they likely lack standing."
+ },
+ {
+  "id": "n285",
+  "state": "NJ",
+  "date": "2026-12-10",
+  "headline": "New Jersey regulators vote to double the social equity excise fee on adult-use cannabis to $5 an ounce",
+  "source": "New Jersey Monitor (via Marijuana Moment)",
+  "url": "https://www.marijuanamoment.net/new-jersey-regulators-double-marijuana-equity-tax-but-stop-short-of-maximum-rate/",
+  "states": "NJ",
+  "playerIds": "",
+  "summary": "New Jersey's Cannabis Regulatory Commission voted unanimously to raise the social equity excise fee, paid by cultivators, from $2.50 to $5 per ounce. At current prices it could have set $60. The fee is meant to fund equity programs."
+ },
+ {
+  "id": "n286",
+  "state": "US",
+  "date": "2026-12-11",
+  "headline": "Federally funded survey: marijuana use among high school seniors fell to 21% in the past year",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/teen-marijuana-use-keeps-falling-as-more-states-legalize-it-for-adults-annual-federally-funded-survey-shows/",
+  "states": "US",
+  "playerIds": "",
+  "summary": "The 2026 Monitoring the Future survey found 21% of 12th graders used marijuana in the past year, down from 25.7%. Use among 8th and 10th graders stayed about the same."
+ },
+ {
+  "id": "n287",
+  "state": "CA",
+  "date": "2026-12-10",
+  "headline": "Gov. Newsom says legalizing marijuana nationwide 'has to be' on his agenda if he is elected president",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/newsom-pledges-to-legalize-marijuana-nationally-if-elected-president-crediting-snoop-dogg-with-normalizing-cannabis-culture/",
+  "states": "CA,US",
+  "playerIds": "",
+  "summary": "California Gov. Gavin Newsom told State Affairs that national marijuana legalization \"has to be\" part of his federal agenda if he is elected president, calling continued criminalization \"ridiculous.\""
+ },
+ {
+  "id": "n288",
+  "state": "ME",
+  "date": "2026-12-11",
+  "headline": "Maine Rep. David Boyer is drafting an emergency bill to cut the federal reference from Maine's hemp definition",
+  "source": "WABI",
+  "url": "https://www.wabi.tv/2026/12/11/maine-lawmaker-proposes-bill-response-federal-hemp-restrictions/",
+  "states": "ME,US",
+  "playerIds": "",
+  "summary": "Rep. David Boyer (R) is drafting an emergency bill so Maine hemp businesses can keep using the state standard. It would not lift federal limits, and needs two-thirds of each chamber plus the governor's signature to take effect immediately."
  }
 ]
