@@ -3,7 +3,7 @@
   "id": "e1",
   "state": "US",
   "date": "2026-12-11",
-  "event": "Remaining hemp redefinition (P.L. 119-37 § 781) takes full effect when the H.R. 6500 § 2019 delay ends, unless Congress acts: THC measured as total THC including THCA; cannabinoids synthesized outside the plant excluded; final products capped at 0.4 mg per container, and intermediate products at 0.3%, of combined total THC plus THC-like cannabinoids (as HHS determines); intermediate products may not be sold to consumers. Stopgap funding under H.R. 6500 § 106(3) also runs until Dec. 11.",
+  "event": "Remaining hemp redefinition (P.L. 119-37 § 781) took full effect when the H.R. 6500 § 2019 delay ended: THC measured as total THC including THCA; cannabinoids synthesized outside the plant excluded; final products capped at 0.4 mg per container, and intermediate products at 0.3%, of combined total THC plus THC-like cannabinoids (as HHS determines); intermediate products may not be sold to consumers. Stopgap funding under H.R. 6500 § 106(3) ran until Dec. 11.",
   "type": "Deadline",
   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr6500enr/html/BILLS-119hr6500enr.htm"
  },
@@ -13,7 +13,7 @@
   "date": "2027-01-03",
   "event": "120th Congress convenes (Jan. 3 under the 20th Amendment unless Congress sets another day)",
   "type": "Congress",
-  "url": "https://constitution.congress.gov/constitution/amendment-20/"
+  "url": "https://www.archives.gov/founding-docs/amendments-11-27"
  },
  {
   "id": "e3",
@@ -99,8 +99,8 @@
   "id": "e13",
   "state": "UT",
   "date": "2027-01-01",
-  "event": "Medical cannabis program fully transitions to Dept. of Agriculture & Food",
-  "type": "Effective date",
+  "event": "Deadline for medical cannabis program duties to move from the Department of Health and Human Services to the Department of Agriculture and Food (by Jan. 1, 2027)",
+  "type": "Deadline",
   "url": "https://medicalcannabis.utah.gov/resources/utah-medical-cannabis-law/2026-utah-medical-cannabis-law-updates/"
  },
  {
@@ -267,9 +267,9 @@
   "id": "e34",
   "state": "US",
   "date": "2026-11-29",
-  "event": "Cutoff in DEA's Oct. 30 guidance: registered and timely-applicant medical businesses may buy and sell only with each other. Partly stayed: on Nov. 25 the D.C. Circuit administratively stayed the guidance as it applies to timely applicants' state-licensed dealings with businesses that are neither registrants nor timely applicants, pending further order",
+  "event": "Cutoff date for DEA's limits on which businesses DEA-registered medical cannabis businesses may trade with. On Dec. 8 the D.C. Circuit lifted its temporary stay of the limits.",
   "type": "Deadline",
-  "url": "https://www.marijuanamoment.net/federal-court-pauses-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/"
+  "url": "https://www.marijuanamoment.net/federal-court-lifts-block-on-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/"
  },
  {
   "id": "e35",
@@ -427,9 +427,9 @@
   "id": "e54",
   "state": "NY",
   "date": "2026-12-14",
-  "event": "Cannabis Control Board meeting (New York City)",
+  "event": "Cannabis Control Board meeting, 11 a.m., Empire State Plaza, Meeting Room 6, Albany",
   "type": "Board meeting",
-  "url": "https://cannabis.ny.gov/cannabis-control-board-meetings"
+  "url": "https://cannabis.ny.gov/ccb-meeting-notice-12-14-26"
  },
  {
   "id": "e55",
@@ -451,7 +451,7 @@
   "id": "e57",
   "state": "MA",
   "date": "2027-02-02",
-  "event": "Cannabis Control Commission public meeting, 10 a.m. (save the date)",
+  "event": "Cannabis Control Commission public hearing, 10 a.m., Worcester Union Station and Microsoft Teams",
   "type": "Board meeting",
   "url": "https://masscannabiscontrol.com/events/cannabis-control-commission-public-meeting-february-2-2027/?occurrence=2027-02-02"
  },
@@ -539,7 +539,7 @@
   "id": "e68",
   "state": "FL",
   "date": "2027-03-02",
-  "event": "2027 regular legislative session convenes (interim committee weeks begin Nov. 30)",
+  "event": "2027 regular legislative session convenes",
   "type": "Legislature",
   "url": "https://flvoicenews.com/florida-legislature-sets-interim-committee-schedule-ahead-of-2027-session/"
  },
@@ -899,7 +899,7 @@
   "id": "e115",
   "state": "NH",
   "date": "2027-01-06",
-  "event": "2027 New Hampshire legislative session convenes; legalization bill requests from Rep. Jared Sullivan and others pending",
+  "event": "2027 New Hampshire legislative session convenes",
   "type": "Legislature",
   "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
  },
@@ -1203,7 +1203,7 @@
   "id": "e154",
   "state": "WA",
   "date": "2027-01-11",
-  "event": "Legislature convenes 2027 regular session (105 days)",
+  "event": "Legislature convenes 2027 regular session",
   "type": "Legislature",
   "url": "https://leg.wa.gov/"
  },
@@ -1235,7 +1235,7 @@
   "id": "e158",
   "state": "NM",
   "date": "2027-01-19",
-  "event": "60-day legislative session opens at noon (bill introduction deadline Feb. 18; session ends March 20)",
+  "event": "First Session of the 58th Legislature opens at noon (bill introduction deadline Feb. 18; session ends at noon March 20)",
   "type": "Legislature",
   "url": "https://www.nmlegis.gov/"
  },
@@ -1542,5 +1542,101 @@
   "event": "Comments due on the Department of Cannabis Control's modified proposed rules to allow multipack cannabis goods (DCC-2026-01-R)",
   "type": "Regulatory",
   "url": "https://mailchi.mp/cannabis.ca.gov/regulatory-notice-proposed-rulemaking-for-cultivation-license-changes-17011323"
+ },
+ {
+  "id": "e197",
+  "state": "US",
+  "date": "2026-12-21",
+  "event": "Smoke Scene Express v. United States (N.D. Tex., Lubbock): parties' proposed briefing schedule due on the hemp businesses' preliminary-injunction motion against the federal hemp THC ban",
+  "type": "Court",
+  "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnd.432001/gov.uscourts.txnd.432001.16.0.pdf"
+ },
+ {
+  "id": "e198",
+  "state": "US",
+  "date": "2027-02-08",
+  "event": "Deadline for registered bulk manufacturers and applicants to comment on or object to Kinetochem LLC's DEA application to bulk-manufacture marijuana and THC",
+  "type": "Deadline",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25044.htm"
+ },
+ {
+  "id": "e199",
+  "state": "CT",
+  "date": "2027-02-02",
+  "event": "Social Equity Council full council meeting (full council meets 10-11 a.m. on the first Tuesday of each month)",
+  "type": "Board meeting",
+  "url": "https://portal.ct.gov/socialequitycouncil/social-equity-council-information/articles/meeting-information"
+ },
+ {
+  "id": "e200",
+  "state": "CT",
+  "date": "2027-01-14",
+  "event": "Social Equity Council Policy/Governance and Legislative Committee meeting",
+  "type": "Board meeting",
+  "url": "https://portal.ct.gov/socialequitycouncil/social-equity-council-information/articles/meeting-information"
+ },
+ {
+  "id": "e201",
+  "state": "MA",
+  "date": "2026-12-15",
+  "event": "Cannabis Control Commission public meeting, 3 p.m., remote via Microsoft Teams: discussion and vote on draft fall regulation redlines",
+  "type": "Board meeting",
+  "url": "https://masscannabiscontrol.com/document/notice-of-public-meeting-december-15-2026/"
+ },
+ {
+  "id": "e202",
+  "state": "NJ",
+  "date": "2027-01-20",
+  "event": "Cannabis Regulatory Commission meeting, 44 South Clinton Avenue, Trenton; registration to speak closes Jan. 18 at 5 p.m.",
+  "type": "Board meeting",
+  "url": "https://www.nj.gov/cannabis/about/meetings/"
+ },
+ {
+  "id": "e203",
+  "state": "NJ",
+  "date": "2027-02-17",
+  "event": "Cannabis Regulatory Commission regular meeting (2027 schedule)",
+  "type": "Board meeting",
+  "url": "https://www.nj.gov/cannabis/about/meetings/"
+ },
+ {
+  "id": "e204",
+  "state": "VA",
+  "date": "2027-02-01",
+  "event": "Applications for microbusiness licenses open; impact applicants can confirm eligibility through the Cannabis Control Authority portal before then",
+  "type": "Deadline",
+  "url": "https://www.marijuanamoment.net/virginia-launches-screening-portal-for-marijuana-social-equity-business-licenses/"
+ },
+ {
+  "id": "e205",
+  "state": "OH",
+  "date": "2026-12-16",
+  "event": "House Judiciary Committee holds 6th hearing on SB 55",
+  "type": "Hearing",
+  "url": "https://ohiohouse.gov/legislation/136/sb55/committee"
+ },
+ {
+  "id": "e206",
+  "state": "VT",
+  "date": "2026-12-16",
+  "event": "Cannabis Control Board December board meeting",
+  "type": "Board meeting",
+  "url": "https://mailchi.mp/7b1b80041d48/ccb-weekly-meeting-announcement-week-of-18261121"
+ },
+ {
+  "id": "e207",
+  "state": "UT",
+  "date": "2026-12-15",
+  "event": "Medical Cannabis Policy Advisory Board meeting, 2-5 p.m., Taylorsville State Office Building and Zoom; agenda includes a discussion of changing hemp laws",
+  "type": "Board meeting",
+  "url": "https://www.utah.gov/pmn/sitemap/notice/1124889.html"
+ },
+ {
+  "id": "e208",
+  "state": "WA",
+  "date": "2027-01-20",
+  "event": "Liquor and Cannabis Board meeting, 10-11 a.m.",
+  "type": "Board meeting",
+  "url": "https://lcb.wa.gov/boardmeetings/board_meetings"
  }
 ]
