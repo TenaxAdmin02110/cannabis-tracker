@@ -66,10 +66,10 @@
  {
   "id": "e9",
   "state": "NE",
-  "date": "Pending",
-  "event": "AG constitutional review of Medical Cannabis Commission rule amendments",
+  "date": "2026-12-14",
+  "event": "Attorney General Mike Hilgers signed off on Medical Cannabis Commission rule amendments; they go to Gov. Jim Pillen and would take effect five days after his approval",
   "type": "Regulatory",
-  "url": "https://www.newsfromthestates.com/node/438551"
+  "url": "https://www.marijuanamoment.net/nebraska-attorney-general-oks-medical-marijuana-rules-changes-including-new-business-fees/"
  },
  {
   "id": "e10",
@@ -1638,5 +1638,29 @@
   "event": "Liquor and Cannabis Board meeting, 10-11 a.m.",
   "type": "Board meeting",
   "url": "https://lcb.wa.gov/boardmeetings/board_meetings"
+ },
+ {
+  "id": "e209",
+  "state": "NE",
+  "date": "2026-12-14",
+  "event": "Medical cannabis product manufacturer license applications close at 11:59 p.m. under the current rules; the commission anticipates reopening applications in early 2027, when all fees would apply",
+  "type": "Deadline",
+  "url": "https://www.marijuanamoment.net/nebraska-attorney-general-oks-medical-marijuana-rules-changes-including-new-business-fees/"
+ },
+ {
+  "id": "e210",
+  "state": "NE",
+  "date": "2027-01-19",
+  "event": "Nebraska Medical Cannabis Commission's next scheduled meeting",
+  "type": "Board meeting",
+  "url": "https://www.marijuanamoment.net/nebraska-attorney-general-oks-medical-marijuana-rules-changes-including-new-business-fees/"
+ },
+ {
+  "id": "e211",
+  "state": "NE",
+  "date": "2027-01-20",
+  "event": "Deadline to introduce a bill letting the Medical Cannabis Commission license in-state testing facilities (10th day of the 2027 session)",
+  "type": "Deadline",
+  "url": "https://www.marijuanamoment.net/nebraska-attorney-general-oks-medical-marijuana-rules-changes-including-new-business-fees/"
  }
 ]
