@@ -3166,5 +3166,104 @@
   "states": "CA",
   "playerIds": "",
   "summary": "State, federal, local and tribal authorities, coordinated through Gov. Gavin Newsom's cannabis enforcement task force, broke up an illicit grow near Mecca. Preliminary results: about 385,000 plants destroyed and about $1 million in cash seized."
+ },
+ {
+  "id": "n325",
+  "state": "US",
+  "date": "2026-12-14",
+  "headline": "Trump says his position on legalizing drugs is \"very in the middle\"",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/trump-says-his-position-on-legalizing-drugs-is-very-in-the-middle/",
+  "states": "US",
+  "playerIds": "p1",
+  "summary": "While discussing chip sales to China, President Trump drew an analogy to drugs and said his position on legalizing drugs, \"I guess, is very in the middle.\" He said drugs get into the country anyway."
+ },
+ {
+  "id": "n326",
+  "state": "US",
+  "date": "2026-12-15",
+  "headline": "DEA says the federal hemp THC ban creates no separate inspection or enforcement framework",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/dea-says-federal-hemp-thc-ban-creates-no-separate-inspection-or-enforcement-framework-as-questions-linger-over-crackdown/",
+  "states": "US",
+  "playerIds": "",
+  "summary": "A DEA spokesperson told The Washington Times the hemp change creates no separate enforcement framework and DEA will use existing authorities. The Times reported DEA will treat the products like other Schedule I drugs. FDA declined comment on future actions."
+ },
+ {
+  "id": "n327",
+  "state": "US",
+  "date": "2026-12-15",
+  "headline": "Justice Department asks the D.C. Circuit not to fast-track medical marijuana companies' challenge to DEA supply-chain rules",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/feds-urge-court-to-reject-medical-marijuana-companies-request-to-fast-track-lawsuit-on-dea-supply-chain-rules/",
+  "states": "US,UT,AZ,OK,PA",
+  "playerIds": "",
+  "summary": "In a Dec. 15 filing, the Justice Department opposed four medical marijuana companies' request to speed up their case, calling the challengers \"a handful\" of businesses. The companies had proposed briefs due Jan. 8 to Feb. 8."
+ },
+ {
+  "id": "n328",
+  "state": "NC",
+  "date": "2026-12-15",
+  "headline": "North Carolina governor's cannabis council approves draft final report recommending state-run retail stores",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/north-carolina-governors-cannabis-council-approves-final-legalization-recommendations-including-state-run-stores/",
+  "states": "NC",
+  "playerIds": "p144",
+  "summary": "The North Carolina Advisory Council on Cannabis voted Dec. 15 to approve its draft final report. It recommends state-run retail stores, modeled on the liquor system, while private licensed businesses would grow and process cannabis."
+ },
+ {
+  "id": "n329",
+  "state": "NY",
+  "date": "2026-12-15",
+  "headline": "Gov. Hochul signs law cracking down on \"cannabis inversion\" of illicit products into New York's legal market",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/new-york-governor-signs-bill-cracking-down-on-cannabis-inversion-of-illicit-products-into-legal-market/",
+  "states": "NY",
+  "playerIds": "p165",
+  "summary": "The law, effective 180 days after enactment, bans moving illicit cannabis into the licensed supply chain. Violators can face civil penalties up to $10,000 a day plus revenue-based penalties; regulators can seek license suspensions up to 30 days during investigations."
+ },
+ {
+  "id": "n330",
+  "state": "GA",
+  "date": "2026-12-14",
+  "headline": "Georgia Agriculture Department will keep enforcing state hemp laws after the federal hemp change",
+  "source": "Georgia Department of Agriculture",
+  "url": "https://agr.georgia.gov/pr/commissioner-tyler-harper-issues-statement-regulatory-advisory-federal-hemp-changes",
+  "states": "GA,US",
+  "playerIds": "",
+  "summary": "Agriculture Commissioner Tyler Harper said the department will keep enforcing Georgia's hemp laws and rules as written unless lawmakers, a court or another controlling legal authority direct otherwise."
+ },
+ {
+  "id": "n331",
+  "state": "WI",
+  "date": "2026-12-14",
+  "headline": "Wisconsin Attorney General Josh Kaul says he is \"confident\" marijuana legalization will happen",
+  "source": "WPR",
+  "url": "https://www.wpr.org/news/wisconsin-attorney-general-josh-kaul-gun-control-marijuana-regulation",
+  "states": "WI,US",
+  "playerIds": "",
+  "summary": "In a WPR interview, Kaul said he is confident legalization will happen and, if so, it should be done thoughtfully, though he stopped short of backing recreational legalization. He said the federal government \"made a mess\" of hemp law."
+ },
+ {
+  "id": "n332",
+  "state": "MA",
+  "date": "2026-12-15",
+  "headline": "Massachusetts Cannabis Control Commission approves draft rules updating testing, medical access and advertising",
+  "source": "Massachusetts Cannabis Control Commission",
+  "url": "https://masscannabiscontrol.com/2026/12/cannabis-control-commission-approves-draft-ch-65-regulations/",
+  "states": "MA",
+  "playerIds": "",
+  "summary": "The commission voted 3-0 on Dec. 15 to approve draft rules, largely in response to Chapter 65 of the Acts of 2026. Public comment opens Jan. 1, a hearing is Feb. 2 and a final vote is planned for March."
+ },
+ {
+  "id": "n333",
+  "state": "MI",
+  "date": "2026-12-10",
+  "headline": "Michigan Cannabis Regulatory Agency puts disciplinary actions and licensing decisions on one webpage",
+  "source": "Michigan Department of Licensing and Regulatory Affairs",
+  "url": "https://www.michigan.gov/lara/news-releases/2026/12/10/press-release-cannabis-regulatory-agency-launches-centralized-hub-for-disciplinary-actions-and",
+  "states": "MI",
+  "playerIds": "",
+  "summary": "The agency's new page gathers its monthly disciplinary action reports and new reports on denied applications and nonrenewed licenses, with links to press releases and Michigan's marijuana industry exclusion list."
  }
 ]
