@@ -1710,5 +1710,37 @@
   "event": "Cannabis Control Authority town hall on adult-use retail licensing and its Emerging Business Support Program, 6–7:30 p.m. (registration encouraged), Board of Supervisors Auditorium, Fairfax County Government Center, Fairfax",
   "type": "Regulatory",
   "url": "https://cca.virginia.gov/news/emerging-business-support-town-halls"
+ },
+ {
+  "id": "e218",
+  "state": "WA",
+  "date": "2027-01-21",
+  "event": "Liquor and Cannabis Board online feedback session on draft New Products rules (lab testing, reporting and sample requirements), 2–4 p.m.",
+  "type": "Regulatory",
+  "url": "https://content.govdelivery.com/accounts/WALCB/bulletins/436a3cd"
+ },
+ {
+  "id": "e219",
+  "state": "WA",
+  "date": "2027-01-25",
+  "event": "Liquor and Cannabis Board online feedback session on draft New Products rules (same material as Jan. 21), 10 a.m.–noon",
+  "type": "Regulatory",
+  "url": "https://content.govdelivery.com/accounts/WALCB/bulletins/436a3cd"
+ },
+ {
+  "id": "e220",
+  "state": "MN",
+  "date": "2027-01-12",
+  "event": "Office of Cannabis Management opens cannabis transporter license application window, 8 a.m.",
+  "type": "Regulatory",
+  "url": "https://content.govdelivery.com/accounts/MNOCM/bulletins/4367e2d"
+ },
+ {
+  "id": "e221",
+  "state": "MN",
+  "date": "2027-02-11",
+  "event": "Cannabis transporter license application window closes, 4 p.m.",
+  "type": "Deadline",
+  "url": "https://content.govdelivery.com/accounts/MNOCM/bulletins/4367e2d"
  }
 ]
