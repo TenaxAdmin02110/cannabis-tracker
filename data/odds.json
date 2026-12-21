@@ -4,8 +4,8 @@
   "state": "US",
   "move": "DEA finalizes Schedule III for all marijuana (incl. adult-use)",
   "horizon": "End of 2027",
-  "probability": 55,
-  "rationale": "Hearing done, final briefs filed; administration backs it, but ALJ, legal challenges and treaty issues add delay. Unchanged Dec. 15: no new development this week."
+  "probability": 40,
+  "rationale": "Lowered from 55: on Dec. 18 DEA's chief judge recommended finding that the government failed to meet its burden of proof and keeping marijuana not already in Schedule III in Schedule I; Administrator Cole can accept or reject it."
  },
  {
   "id": "o2",
@@ -180,8 +180,8 @@
   "state": "IN",
   "move": "Medical cannabis law enacted",
   "horizon": "End of 2027",
-  "probability": 23,
-  "rationale": "Sen. Bohacek has now filed his pharmacy-model medical bill and Gov. Braun leaves the decision to lawmakers; the Republican legislature remains the hurdle."
+  "probability": 28,
+  "rationale": "Raised from 23: Gov. Braun says he would sign a medical marijuana bill if lawmakers pass one, and Sen. Bohacek says he will file a pharmacy-model medical bill; the Republican legislature remains the main hurdle."
  },
  {
   "id": "o24",

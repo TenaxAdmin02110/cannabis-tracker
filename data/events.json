@@ -18,10 +18,10 @@
  {
   "id": "e3",
   "state": "US",
-  "date": "Pending",
-  "event": "DEA ALJ Julius issues recommendation on moving all marijuana to Schedule III; DEA final rule follows",
+  "date": "2026-12-18",
+  "event": "DEA Chief Administrative Law Judge Derek Julius recommended that marijuana not already in Schedule III remain in Schedule I; parties may file exceptions within 20 days (subject to extensions), and after a required waiting period of at least 25 days the judge sends it to DEA Administrator Terrance Cole for the final decision",
   "type": "Regulatory",
-  "url": "https://www.marijuanamoment.net/dea-files-final-brief-in-cannabis-rescheduling-hearing-newsletter-november-9-2026/"
+  "url": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/"
  },
  {
   "id": "e4",
@@ -1742,5 +1742,53 @@
   "event": "Cannabis transporter license application window closes, 4 p.m.",
   "type": "Deadline",
   "url": "https://content.govdelivery.com/accounts/MNOCM/bulletins/4367e2d"
+ },
+ {
+  "id": "e222",
+  "state": "US",
+  "date": "2027-01-07",
+  "event": "Exceptions due from hearing parties on the DEA judge's Dec. 18 rescheduling recommendation (20 days from the decision, subject to any granted extensions)",
+  "type": "Deadline",
+  "url": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/"
+ },
+ {
+  "id": "e223",
+  "state": "US",
+  "date": "2027-01-15",
+  "event": "D.C. Circuit challenge to DEA supply-chain rules: medical marijuana companies' opening briefs due (friend-of-the-court briefs for the companies or neither side due Jan. 20)",
+  "type": "Deadline",
+  "url": "https://www.marijuanamoment.net/federal-appeals-court-agrees-to-fast-track-medical-marijuana-companies-lawsuit-over-dea-supply-chain-restrictions/"
+ },
+ {
+  "id": "e224",
+  "state": "US",
+  "date": "2027-02-15",
+  "event": "D.C. Circuit challenge to DEA supply-chain rules: DEA's answering brief due (friend-of-the-court briefs backing the government due Feb. 19)",
+  "type": "Deadline",
+  "url": "https://www.marijuanamoment.net/federal-appeals-court-agrees-to-fast-track-medical-marijuana-companies-lawsuit-over-dea-supply-chain-restrictions/"
+ },
+ {
+  "id": "e225",
+  "state": "US",
+  "date": "2027-02-25",
+  "event": "D.C. Circuit challenge to DEA supply-chain rules: companies' reply briefs due; oral argument to be set after briefing",
+  "type": "Deadline",
+  "url": "https://www.marijuanamoment.net/federal-appeals-court-agrees-to-fast-track-medical-marijuana-companies-lawsuit-over-dea-supply-chain-restrictions/"
+ },
+ {
+  "id": "e226",
+  "state": "US",
+  "date": "2027-01-31",
+  "event": "IRS Notice 2027-6: deadline for businesses serving both medical and recreational markets to establish a separate medical business for 280E relief (or the last day of the 2026 tax year, if later)",
+  "type": "Deadline",
+  "url": "https://www.marijuanamoment.net/irs-issues-marijuana-tax-guidance-under-rescheduling-giving-medical-businesses-relief-for-all-of-2026-but-not-past-years/"
+ },
+ {
+  "id": "e227",
+  "state": "US",
+  "date": "2027-03-01",
+  "event": "Public comments due to Treasury and the IRS on Notice 2027-6 (marijuana tax guidance under rescheduling)",
+  "type": "Deadline",
+  "url": "https://www.marijuanamoment.net/irs-issues-marijuana-tax-guidance-under-rescheduling-giving-medical-businesses-relief-for-all-of-2026-but-not-past-years/"
  }
 ]
