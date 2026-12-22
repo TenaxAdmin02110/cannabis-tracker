@@ -107,7 +107,7 @@
   "id": "e14",
   "state": "VA",
   "date": "2027-01-13",
-  "event": "2027 General Assembly convenes; the cannabis transition commission may offer recommendations",
+  "event": "2027 General Assembly session begins; the joint cannabis transition commission could put forward its own recommendations as lawmakers prepare for the session",
   "type": "Legislature",
   "url": "https://www.marijuanamoment.net/virginia-lawmakers-consider-using-marijuana-revenue-to-fund-substance-misuse-services-in-schools/"
  },
@@ -155,9 +155,9 @@
   "id": "e20",
   "state": "IN",
   "date": "2027-01",
-  "event": "2027 session: Sen. Mike Bohacek's filed medical marijuana bill (doctors prescribe; patients fill at licensed pharmacies) must clear committee",
+  "event": "2027 session: Sen. Mike Bohacek's medical marijuana proposal would let patients get cannabis from pharmacies, including compounding pharmacies, rather than dispensaries; he calls it 'a big uphill fight'",
   "type": "Legislature",
-  "url": "https://wibc.com/903723/indiana-lawmakers-to-revisit-medical-marijuana-in-january/"
+  "url": "https://www.marijuanamoment.net/indiana-gop-governor-pledges-to-sign-medical-marijuana-bill-as-democratic-senator-pitches-plan-not-managed-through-the-pharmaceutical-industry/"
  },
  {
   "id": "e21",
@@ -618,10 +618,10 @@
  {
   "id": "e79",
   "state": "VA",
-  "date": "2027-01",
-  "event": "Retail marijuana regulations published and effective (target in the Cannabis Control Authority's timeline)",
+  "date": "2027-02-01",
+  "event": "Retail marijuana regulations must take effect by Feb. 1 (to be published in the Virginia Register of Regulations in January)",
   "type": "Regulatory",
-  "url": "https://cca.virginia.gov/business/licensing"
+  "url": "https://virginiabusiness.com/virginia-cannabis-control-authority-approves-retail-marijuana-regulations-163-store-cap/"
  },
  {
   "id": "e80",
@@ -1075,7 +1075,7 @@
   "id": "e138",
   "state": "OH",
   "date": "2027-01-11",
-  "event": "Gov.-elect Amy Acton inaugurated",
+  "event": "Gov.-elect Amy Acton's term begins (public ceremonial swearing-in is Jan. 10)",
   "type": "Executive",
   "url": "https://2026governortracker.bhfs.com/"
  },
@@ -1155,7 +1155,7 @@
   "id": "e148",
   "state": "MT",
   "date": "2027-01-04",
-  "event": "70th Montana Legislature convenes (90-day session)",
+  "event": "70th Montana Legislature convenes (regular session of up to 90 legislative days)",
   "type": "Legislature",
   "url": "https://revenue.mt.gov/news/recent-news/cannabis-dec-2026-newsletter"
  },
@@ -1331,9 +1331,9 @@
   "id": "e170",
   "state": "US",
   "date": "2026-12-16",
-  "event": "Opponents are set to file their reply brief in the D.C. Circuit appeal over the Medicare hemp incentive program (as reported)",
-  "type": "Deadline",
-  "url": "https://www.marijuanamoment.net/federal-health-officials-defend-trumps-hemp-cbd-medicare-coverage-plan-in-new-court-brief/"
+  "event": "Opponents filed their reply brief in the D.C. Circuit appeal over the Medicare hemp incentive program, asking the court to revive their dismissed lawsuit",
+  "type": "Court",
+  "url": "https://www.marijuanamoment.net/marijuana-opponents-say-trumps-hemp-cbd-medicare-plan-creates-a-cartel-of-federally-sanctioned-cannabinoid-dealers/"
  },
  {
   "id": "e171",
@@ -1747,7 +1747,7 @@
   "id": "e222",
   "state": "US",
   "date": "2027-01-07",
-  "event": "Exceptions due from hearing parties on the DEA judge's Dec. 18 rescheduling recommendation (20 days from the decision, subject to any granted extensions)",
+  "event": "Exceptions due from hearing parties on the DEA judge's Dec. 18 rescheduling recommendation (the decision allows 20 days, subject to any granted extensions; Jan. 7 is the 20th day)",
   "type": "Deadline",
   "url": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/"
  },
@@ -1790,5 +1790,29 @@
   "event": "Public comments due to Treasury and the IRS on Notice 2027-6 (marijuana tax guidance under rescheduling)",
   "type": "Deadline",
   "url": "https://www.marijuanamoment.net/irs-issues-marijuana-tax-guidance-under-rescheduling-giving-medical-businesses-relief-for-all-of-2026-but-not-past-years/"
+ },
+ {
+  "id": "e228",
+  "state": "NE",
+  "date": "2026-12-26",
+  "event": "Medical Cannabis Commission's amended regulations, including new license fees, take effect",
+  "type": "Effective date",
+  "url": "https://www.marijuanamoment.net/nebraska-governor-approves-new-medical-marijuana-business-fees-but-action-on-dispensary-licensing-remains-pending/"
+ },
+ {
+  "id": "e229",
+  "state": "OH",
+  "date": "2027-01-10",
+  "event": "Public ceremonial swearing-in of Gov.-elect Amy Acton in Columbus",
+  "type": "Executive",
+  "url": "https://2026governortracker.bhfs.com/"
+ },
+ {
+  "id": "e230",
+  "state": "US",
+  "date": "2027-01-01",
+  "event": "Medicare LEAD model's Substance Access incentive begins, covering only hemp products that meet the revised federal hemp definition",
+  "type": "Regulatory",
+  "url": "https://www.marijuanamoment.net/trump-administration-expands-medicare-hemp-program-to-include-state-licensed-medical-marijuana-products/"
  }
 ]
