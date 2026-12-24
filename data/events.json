@@ -1814,5 +1814,13 @@
   "event": "Medicare LEAD model's Substance Access incentive begins, covering only hemp products that meet the revised federal hemp definition",
   "type": "Regulatory",
   "url": "https://www.marijuanamoment.net/trump-administration-expands-medicare-hemp-program-to-include-state-licensed-medical-marijuana-products/"
+ },
+ {
+  "id": "e231",
+  "state": "US",
+  "date": "2027-12-31",
+  "event": "End of USDA's enforcement delay: until this date, hemp grown under the USDA Domestic Hemp Production Program may be tested at labs not registered with the DEA",
+  "type": "Deadline",
+  "url": "https://www.ams.usda.gov/content/usda-extends-enforcement-deadline-hemp-be-tested-dea-registered-laboratories-3"
  }
 ]
