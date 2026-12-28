@@ -4057,5 +4057,38 @@
   "states": "VA",
   "playerIds": "",
   "summary": "A state survey found nearly all patients surveyed said medical cannabis improved their condition or symptoms. Affordability is a major concern. Most surveyed patients expect to stay in the medical program as adult-use sales begin, some also using retail stores."
+ },
+ {
+  "id": "n420",
+  "state": "NH",
+  "date": "2026-12-26",
+  "headline": "New Hampshire bill would let officials allow medical cannabis centers to trade across state and national lines if federal law or policy permits",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/new-hampshire-medical-marijuana-businesses-could-trade-across-state-and-national-borders-under-new-bill/",
+  "states": "NH",
+  "playerIds": "",
+  "summary": "Rep. Wendy Thomas's HB 192 would let state health officials allow medical cannabis centers to trade interstate and internationally if federal law or policy permits. It would drop two federal-law patient warnings, one on gun rights; gun laws stay unchanged."
+ },
+ {
+  "id": "n421",
+  "state": "GA",
+  "date": "2026-12-23",
+  "headline": "Gov. Kemp names Ethan Underwood chairman of Georgia's Access to Medical Cannabis Commission",
+  "source": "Office of the Governor of Georgia",
+  "url": "https://gov.georgia.gov/press-releases/2026-12-23/gov-kemp-announces-236-appointments-and-reappointments-boards-and",
+  "states": "GA",
+  "playerIds": "p27",
+  "summary": "On Dec. 23, Gov. Brian Kemp announced Alpharetta lawyer Ethan Underwood's appointment to the Georgia Access to Medical Cannabis Commission, where he will serve as chairman. Underwood's practice includes land use, zoning and commercial real estate."
+ },
+ {
+  "id": "n422",
+  "state": "NV",
+  "date": "2026-12-24",
+  "headline": "Nevada cannabis regulators launch dashboard with quarterly statewide industry data",
+  "source": "FOX5 Las Vegas",
+  "url": "https://www.fox5vegas.com/2026/12/24/nevada-cannabis-compliance-board-launches-quarterly-data-dashboard/",
+  "states": "NV",
+  "playerIds": "",
+  "summary": "Nevada's Cannabis Compliance Board launched a Data Dashboard on its website in early December. Updated quarterly from licensee data in METRC, the state's tracking system, it shows statewide license, harvest, retail sales and testing figures back to early 2024."
  }
 ]
