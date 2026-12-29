@@ -1195,9 +1195,9 @@
   "id": "e153",
   "state": "OR",
   "date": "2027-01-11",
-  "event": "Legislature convenes 2027 long session (projected adjournment June 19)",
+  "event": "Legislature's organizational day: members sworn in ahead of the 2027 session",
   "type": "Legislature",
-  "url": "https://www.multistate.us/resources/2027-legislative-session-dates"
+  "url": "https://www.oregonlegislature.gov/secretary-of-senate/Documents/2027%20Session%20Calendar.pdf"
  },
  {
   "id": "e154",
@@ -1434,7 +1434,7 @@
  {
   "id": "e183",
   "state": "IN",
-  "date": "2027-01-12",
+  "date": "2027-01-11",
   "event": "Indiana General Assembly 2027 session convenes (scheduled to adjourn April 29)",
   "type": "Legislature",
   "url": "https://ballotpedia.org/Dates_of_2027_state_legislative_sessions"
@@ -1822,5 +1822,285 @@
   "event": "End of USDA's enforcement delay: until this date, hemp grown under the USDA Domestic Hemp Production Program may be tested at labs not registered with the DEA",
   "type": "Deadline",
   "url": "https://www.ams.usda.gov/content/usda-extends-enforcement-deadline-hemp-be-tested-dea-registered-laboratories-3"
+ },
+ {
+  "id": "e232",
+  "state": "US",
+  "date": "2026-12-30",
+  "event": "Government's response due on hemp businesses' motion asking the Texas federal court to reconsider denying relief against the hemp THC ban",
+  "type": "Court",
+  "url": "https://www.marijuanamoment.net/fda-says-it-could-take-until-2028-to-release-records-about-federal-hemp-thc-ban-new-filing-in-industry-lawsuit-shows/"
+ },
+ {
+  "id": "e233",
+  "state": "US",
+  "date": "2027-02-19",
+  "event": "Deadline for registered bulk manufacturers and applicants to comment on or object to Noramco's DEA application to bulk-manufacture marijuana and THC (synthetic only)",
+  "type": "Deadline",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25900.htm"
+ },
+ {
+  "id": "e234",
+  "state": "AK",
+  "date": "2026-12-30",
+  "event": "Department of Health regulations on medical use of marijuana (7 AAC 34) take effect",
+  "type": "Effective date",
+  "url": "https://aws.state.ak.us/OnlinePublicNotices/Notices/View.aspx?id=226053"
+ },
+ {
+  "id": "e235",
+  "state": "AK",
+  "date": "2027-01-20",
+  "event": "Marijuana Control Board regulation 3 AAC 306.816 (tolling time to file a notice of defense) takes effect",
+  "type": "Effective date",
+  "url": "https://aws.state.ak.us/OnlinePublicNotices/Notices/View.aspx?id=226317"
+ },
+ {
+  "id": "e236",
+  "state": "CT",
+  "date": "2026-12-31",
+  "event": "Last day DCP accepts provisional cultivator license applications",
+  "type": "Deadline",
+  "url": "https://portal.ct.gov/cannabis/-/media/cannabis/notices/2026/12212026-cultivator-deadline.pdf"
+ },
+ {
+  "id": "e237",
+  "state": "CT",
+  "date": "2027-01-06",
+  "event": "Gov. Ned Lamont's inauguration, noon, State Armory",
+  "type": "Executive",
+  "url": "https://portal.ct.gov/governor/inauguration"
+ },
+ {
+  "id": "e238",
+  "state": "CT",
+  "date": "2027-01-11",
+  "event": "Social Equity Council Reinvestment/Workforce committee meets",
+  "type": "Board meeting",
+  "url": "https://portal.ct.gov/socialequitycouncil/social-equity-council-information/articles/meeting-information"
+ },
+ {
+  "id": "e239",
+  "state": "CT",
+  "date": "2027-01-20",
+  "event": "Social Equity Council Finance committee meets",
+  "type": "Board meeting",
+  "url": "https://portal.ct.gov/socialequitycouncil/social-equity-council-information/articles/meeting-information"
+ },
+ {
+  "id": "e240",
+  "state": "CT",
+  "date": "2027-03-01",
+  "event": "Social Equity Council Reinvestment/Workforce committee meets",
+  "type": "Board meeting",
+  "url": "https://portal.ct.gov/socialequitycouncil/social-equity-council-information/articles/meeting-information"
+ },
+ {
+  "id": "e241",
+  "state": "CT",
+  "date": "2027-03-11",
+  "event": "Social Equity Council Policy/Governance and Legislative committee meets",
+  "type": "Board meeting",
+  "url": "https://portal.ct.gov/socialequitycouncil/social-equity-council-information/articles/meeting-information"
+ },
+ {
+  "id": "e242",
+  "state": "CT",
+  "date": "2027-03-17",
+  "event": "Social Equity Council Finance committee meets",
+  "type": "Board meeting",
+  "url": "https://portal.ct.gov/socialequitycouncil/social-equity-council-information/articles/meeting-information"
+ },
+ {
+  "id": "e243",
+  "state": "DC",
+  "date": "2027-01-02",
+  "event": "Mayor-elect Janeese Lewis George takes office",
+  "type": "Executive",
+  "url": "https://wjla.com/news/local/dc-janeese-lewis-george-mayor-elect-transition-team-obama-admin-affordable-child-care-housing-budget-gap-police-chief-white-house-trump-council-vacancies-whats-next"
+ },
+ {
+  "id": "e244",
+  "state": "CA",
+  "date": "2027-01-01",
+  "event": "AB 2532 and AB 1965 provisions take effect, including the Poison Help line number on edible and beverage labels",
+  "type": "Effective date",
+  "url": "https://harris-sliwoski.com/cannalawblog/california-cannabis-laws-2027-compliance/"
+ },
+ {
+  "id": "e245",
+  "state": "NJ",
+  "date": "2027-01-01",
+  "event": "Social Equity Excise Fee rises to $5 per ounce",
+  "type": "Effective date",
+  "url": "https://www.nj.gov/cannabis/documents/news-events/Press%20Release%20-%20Social%20Equity%20Excise%20Fee%202027.pdf"
+ },
+ {
+  "id": "e246",
+  "state": "NJ",
+  "date": "2027-03-17",
+  "event": "Cannabis Regulatory Commission meeting, 11 a.m., Trenton",
+  "type": "Board meeting",
+  "url": "https://www.nj.gov/cannabis/documents/meetings/2026-12-10/December%2010%202026%20slides.pdf"
+ },
+ {
+  "id": "e247",
+  "state": "NV",
+  "date": "2027-02-18",
+  "event": "Cannabis Compliance Board meeting",
+  "type": "Board meeting",
+  "url": "https://ccb.nv.gov/"
+ },
+ {
+  "id": "e248",
+  "state": "NV",
+  "date": "2027-01-13",
+  "event": "Gov. Aaron Ford's first State of the State address, Carson City",
+  "type": "Executive",
+  "url": "https://www.reviewjournal.com/local/local-nevada/fords-first-state-of-nevada-address-as-governor-to-focus-on-affordability-3920882/"
+ },
+ {
+  "id": "e249",
+  "state": "NY",
+  "date": "2027-01-08",
+  "event": "Gov. Kathy Hochul's public inaugural ceremony for her second full term, 2 p.m., Carnegie Hall (a private swearing-in is planned for Jan. 1 in Albany)",
+  "type": "Executive",
+  "url": "https://www.cityandstateny.com/politics/2026/11/hochul-plans-jan-8-inauguration-carnegie-hall/417436/"
+ },
+ {
+  "id": "e250",
+  "state": "NY",
+  "date": "2027-01-07",
+  "event": "Office of Cannabis Management Veterans & Cannabis Town Hall, Albany Public Library, 1–4 p.m.",
+  "type": "Hearing",
+  "url": "https://cannabis.ny.gov/event/veterans-cannabis-albany"
+ },
+ {
+  "id": "e251",
+  "state": "NY",
+  "date": "2027-01-13",
+  "event": "Office of Cannabis Management Veterans & Cannabis Town Hall, Ithaca (Tompkins County Public Library), 4–6 p.m.",
+  "type": "Hearing",
+  "url": "https://cannabis.ny.gov/events"
+ },
+ {
+  "id": "e252",
+  "state": "NY",
+  "date": "2027-02-08",
+  "event": "Office of Cannabis Management Veterans & Cannabis Town Hall, Utica Library, 5–7 p.m.",
+  "type": "Hearing",
+  "url": "https://cannabis.ny.gov/events"
+ },
+ {
+  "id": "e253",
+  "state": "OR",
+  "date": "2027-01-19",
+  "event": "2027 legislative session begins",
+  "type": "Legislature",
+  "url": "https://www.oregonlegislature.gov/secretary-of-senate/Documents/2027%20Session%20Calendar.pdf"
+ },
+ {
+  "id": "e254",
+  "state": "MA",
+  "date": "2027-03-04",
+  "event": "Cannabis Control Commission public meeting, 10 a.m.",
+  "type": "Board meeting",
+  "url": "https://masscannabiscontrol.com/events/cannabis-control-commission-public-meeting-march-4-2027/?occurrence=2027-03-04"
+ },
+ {
+  "id": "e255",
+  "state": "MA",
+  "date": "2027-03-11",
+  "event": "Cannabis Control Commission public meeting, 10 a.m.",
+  "type": "Board meeting",
+  "url": "https://masscannabiscontrol.com/events/cannabis-control-commission-public-meeting-march-11-2027/?occurrence=2027-03-11"
+ },
+ {
+  "id": "e256",
+  "state": "MA",
+  "date": "2027-01-07",
+  "event": "Gov. Maura Healey sworn in for a second term",
+  "type": "Executive",
+  "url": "https://www.wbur.org/news/2026/12/10/massachusetts-governor-maura-healey-2nd-term-priorities-challenges"
+ },
+ {
+  "id": "e257",
+  "state": "MN",
+  "date": "2027-01-05",
+  "event": "Paul Schnell starts as executive director of the Cannabis Expungement Board",
+  "type": "Executive",
+  "url": "https://2026governortracker.bhfs.com/"
+ },
+ {
+  "id": "e258",
+  "state": "RI",
+  "date": "2027-01-15",
+  "event": "Cannabis Control Commission meeting, 1 p.m., Public Utilities Commission",
+  "type": "Board meeting",
+  "url": "https://ccc.ri.gov/sites/g/files/xkgbur991/files/2026-12/Cannabis%20Control%20Commission%202027%20Annual%20Meeting%20Notice.pdf"
+ },
+ {
+  "id": "e259",
+  "state": "RI",
+  "date": "2027-02-12",
+  "event": "Cannabis Control Commission meeting, 1 p.m., Public Utilities Commission",
+  "type": "Board meeting",
+  "url": "https://ccc.ri.gov/sites/g/files/xkgbur991/files/2026-12/Cannabis%20Control%20Commission%202027%20Annual%20Meeting%20Notice.pdf"
+ },
+ {
+  "id": "e260",
+  "state": "RI",
+  "date": "2027-03-19",
+  "event": "Cannabis Control Commission meeting, 1 p.m., Department of Administration",
+  "type": "Board meeting",
+  "url": "https://ccc.ri.gov/sites/g/files/xkgbur991/files/2026-12/Cannabis%20Control%20Commission%202027%20Annual%20Meeting%20Notice.pdf"
+ },
+ {
+  "id": "e261",
+  "state": "VT",
+  "date": "2027-01-13",
+  "event": "Cannabis Control Board mid-month administrative meeting, 1 p.m.",
+  "type": "Board meeting",
+  "url": "https://ccb.vermont.gov/calendar/month/202701"
+ },
+ {
+  "id": "e262",
+  "state": "VT",
+  "date": "2027-01-27",
+  "event": "Cannabis Control Board meeting, 1 p.m.",
+  "type": "Board meeting",
+  "url": "https://ccb.vermont.gov/event/ccb-meeting-29"
+ },
+ {
+  "id": "e263",
+  "state": "VT",
+  "date": "2027-02-10",
+  "event": "Cannabis Control Board mid-month administrative meeting, 1 p.m.",
+  "type": "Board meeting",
+  "url": "https://ccb.vermont.gov/calendar/month/202702"
+ },
+ {
+  "id": "e264",
+  "state": "VT",
+  "date": "2027-02-24",
+  "event": "Cannabis Control Board meeting, 1 p.m.",
+  "type": "Board meeting",
+  "url": "https://ccb.vermont.gov/calendar/month/202702"
+ },
+ {
+  "id": "e265",
+  "state": "VT",
+  "date": "2027-03-17",
+  "event": "Cannabis Control Board mid-month administrative meeting, 1 p.m.",
+  "type": "Board meeting",
+  "url": "https://ccb.vermont.gov/calendar/month/202703"
+ },
+ {
+  "id": "e266",
+  "state": "WA",
+  "date": "2027-01-22",
+  "event": "Agriculture Department's amended cannabis laboratory accreditation rules (chapter 16-310 WAC) take effect",
+  "type": "Effective date",
+  "url": "https://agr.wa.gov/services/rulemaking/wac-16-310-cannabis-labs-051926"
  }
 ]
