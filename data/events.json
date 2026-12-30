@@ -1650,10 +1650,10 @@
  {
   "id": "e210",
   "state": "NE",
-  "date": "2027-01-19",
-  "event": "Nebraska Medical Cannabis Commission's next scheduled meeting",
+  "date": "2027-01-26",
+  "event": "Nebraska Medical Cannabis Commission's next public meeting (rescheduled)",
   "type": "Board meeting",
-  "url": "https://www.marijuanamoment.net/nebraska-attorney-general-oks-medical-marijuana-rules-changes-including-new-business-fees/"
+  "url": "https://mcc.nebraska.gov/sites/default/files/doc/Nebraska%20Medical%20Cannabis%20Commission%20Announces%20Amended%20Regulations%20Now%20in%20Effect.pdf"
  },
  {
   "id": "e211",
@@ -1747,9 +1747,9 @@
   "id": "e222",
   "state": "US",
   "date": "2027-01-07",
-  "event": "Exceptions due from hearing parties on the DEA judge's Dec. 18 rescheduling recommendation (the decision allows 20 days, subject to any granted extensions; Jan. 7 is the 20th day)",
+  "event": "Exceptions still due Jan. 7 from other hearing participants on the DEA judge's Dec. 18 recommendation against broader marijuana rescheduling; the judge moved the government's deadline to Jan. 27",
   "type": "Deadline",
-  "url": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/"
+  "url": "https://www.marijuanamoment.net/dea-judge-gives-trump-administration-more-time-to-object-to-his-marijuana-rescheduling-recommendation-potentially-delaying-final-decision/"
  },
  {
   "id": "e223",
@@ -2102,5 +2102,37 @@
   "event": "Agriculture Department's amended cannabis laboratory accreditation rules (chapter 16-310 WAC) take effect",
   "type": "Effective date",
   "url": "https://agr.wa.gov/services/rulemaking/wac-16-310-cannabis-labs-051926"
+ },
+ {
+  "id": "e267",
+  "state": "US",
+  "date": "2027-01-27",
+  "event": "Government's extended deadline to file exceptions to the DEA judge's recommendation against broader marijuana rescheduling",
+  "type": "Deadline",
+  "url": "https://www.marijuanamoment.net/dea-judge-gives-trump-administration-more-time-to-object-to-his-marijuana-rescheduling-recommendation-potentially-delaying-final-decision/"
+ },
+ {
+  "id": "e268",
+  "state": "US",
+  "date": "2027-02-17",
+  "event": "Deadline for designated rescheduling opponents to respond to the government's exceptions; the case goes to the DEA Administrator only after all timely filings are processed",
+  "type": "Deadline",
+  "url": "https://www.marijuanamoment.net/dea-judge-gives-trump-administration-more-time-to-object-to-his-marijuana-rescheduling-recommendation-potentially-delaying-final-decision/"
+ },
+ {
+  "id": "e269",
+  "state": "NV",
+  "date": "2027-01-01",
+  "event": "Nevada cannabis tax permit (SB 41): Department of Taxation issues permit denial notices and tells the Cannabis Compliance Board to suspend licenses of sellers that did not apply by Sept. 1, 2026 or have noncompliance not cured by Jan. 1",
+  "type": "Effective date",
+  "url": "https://tax.nv.gov/?p=31383"
+ },
+ {
+  "id": "e270",
+  "state": "NV",
+  "date": "2027-01-15",
+  "event": "Department of Taxation deadline to mail all approved cannabis tax permits under SB 41; no cannabis seller may legally operate without one",
+  "type": "Deadline",
+  "url": "https://tax.nv.gov/?p=31383"
  }
 ]
