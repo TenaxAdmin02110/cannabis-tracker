@@ -2134,5 +2134,21 @@
   "event": "Department of Taxation deadline to mail all approved cannabis tax permits under SB 41; no cannabis seller may legally operate without one",
   "type": "Deadline",
   "url": "https://tax.nv.gov/?p=31383"
+ },
+ {
+  "id": "e271",
+  "state": "MI",
+  "date": "2027-01-31",
+  "event": "Deadline for Michigan social equity All-Star Program participants to submit 2027 renewal forms (accepted starting Jan. 1); those who do not renew are removed from the program, affecting future Social Equity Grant eligibility",
+  "type": "Deadline",
+  "url": "https://www.michigan.gov/lara/news-releases/2026/12/30/press-release-all-star-program-renewal"
+ },
+ {
+  "id": "e272",
+  "state": "NH",
+  "date": "2027-01-06",
+  "event": "HB 262 (marijuana legalization without possession limits or regulated sales) scheduled for formal introduction in the House and referral to the Criminal Justice and Public Safety Committee",
+  "type": "Legislature",
+  "url": "https://www.marijuanamoment.net/marijuana-would-be-legalized-without-possession-limits-or-regulated-sales-under-new-hampshire-bill/"
  }
 ]
