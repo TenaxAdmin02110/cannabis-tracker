@@ -2,7 +2,7 @@
   "title": "National Cannabis Outlook Tracker",
   "titleSuffix": "Tenax Strategies",
   "lang": "en",
-  "published": "2026-12-31T12:32:11Z",
+  "published": "2027-01-01T12:28:21Z",
   "datasets": {
     "basemap": {
       "file": "basemap.json",
@@ -41,10 +41,10 @@
     },
     "news": {
       "file": "news.json",
-      "bytes": 236035,
-      "rows": 396,
-      "sha256": "0b77566d7bd47f34ab31339e4f3ac69c772b7103d2361bbb44196fdb5bb09300",
-      "changed": "2026-12-31T12:32:11Z"
+      "bytes": 238771,
+      "rows": 400,
+      "sha256": "950fd9951610ba498a279813151b3a347d5d29c924036b4c5158f170937b9049",
+      "changed": "2027-01-01T12:28:21Z"
     },
     "odds": {
       "file": "odds.json",
